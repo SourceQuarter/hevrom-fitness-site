@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hevrom Fitness Studio</title>
+<meta name="claude:search" content="Sitio web de demostración para Hevrom Fitness Studio, un gimnasio en Alajuela, Costa Rica. Muestra clases de fuerza híbrida, grupos pequeños y Hyrox, planes, horarios, el coach y la invitación a la gran inauguración, en negro con acentos verdes. Otros nombres: landing page, página de gimnasio, sitio de fitness.">
+<meta name="description" content="Hevrom Fitness Studio: fuerza híbrida, grupos pequeños y Hyrox en Alajuela, Costa Rica.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --g:#a3e635; --k:#0c0c0c; --w:#f4f4f2; --muted:#9a9a96; --line:#2a2a2a; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Inter", system-ui, sans-serif; background:var(--k); color:var(--w); padding-bottom:64px; }
+  .demo { background:#1f2a0c; color:#d9f5a0; text-align:center; font-size:13px; padding:8px 16px; }
+  .display { font-family:"Bungee", "Impact", sans-serif; font-weight:400; letter-spacing:.5px; text-transform:uppercase; }
+  nav { display:flex; justify-content:space-between; align-items:center; padding:18px 28px; background:var(--k); border-bottom:1px solid var(--line); }
+  nav .logo { color:var(--w); font-size:20px; display:flex; align-items:center; gap:12px; }
+  nav .logo svg { width:30px; height:30px; }
+  nav ul { display:flex; gap:28px; list-style:none; margin:0; padding:0; }
+  nav a { color:var(--g); text-decoration:none; font-family:"Bungee", sans-serif; font-size:14px; }
+  .hero { min-height:88vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:60px 20px; position:relative; overflow:hidden;
+    background:radial-gradient(ellipse at 50% 40%, #1d2a08 0%, #0c0c0c 60%); }
+  .hero .content { position:relative; z-index:1; }
+  .hero h1 { color:var(--g); font-size:clamp(44px, 9vw, 110px); line-height:.95; margin:0 0 24px; }
+  .hero p { max-width:560px; color:#d8d8d4; font-size:18px; line-height:1.5; margin:0 auto 30px; }
+  .tag { color:var(--muted); font-size:13px; letter-spacing:3px; text-transform:uppercase; margin-bottom:18px; }
+  .btn { display:inline-block; border:3px solid var(--g); color:var(--g); font-family:"Bungee", sans-serif; font-size:18px; padding:12px 24px; text-decoration:none; }
+  .btn.solid { background:var(--g); color:var(--k); }
+  .strip { background:var(--g); color:var(--k); display:flex; justify-content:center; gap:40px; flex-wrap:wrap; padding:22px 20px; }
+  .strip div { font-family:"Bungee", sans-serif; font-size:20px; }
+  section { padding:80px 28px; max-width:1100px; margin:0 auto; }
+  h2 { color:var(--g); font-size:clamp(30px, 5vw, 52px); margin:0 0 32px; line-height:1; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:2px; background:var(--line); border:2px solid var(--line); }
+  .cell { background:var(--k); padding:30px 24px; }
+  .cell h3 { font-family:"Bungee", sans-serif; font-weight:400; color:var(--g); margin:0 0 10px; font-size:22px; }
+  .cell p { margin:0; color:#bdbdb8; line-height:1.5; font-size:15px; }
+  .ph { background:#1a1a1a; border:2px dashed #3a3a3a; color:#7a7a76; display:flex; align-items:center; justify-content:center; text-align:center; padding:24px; min-height:220px; font-size:14px; letter-spacing:.08em; text-transform:uppercase; }
+  .plans { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; }
+  .plan { border:2px solid var(--line); padding:32px 26px; }
+  .plan.hot { background:var(--g); color:var(--k); border-color:var(--g); }
+  .plan h3 { font-family:"Bungee", sans-serif; font-weight:400; margin:0 0 12px; font-size:22px; }
+  .price { font-family:"Bungee", sans-serif; font-size:40px; margin:6px 0 14px; }
+  .price small { font-family:"Inter", sans-serif; font-size:14px; font-weight:600; opacity:.7; }
+  .plan p { margin:0; font-size:15px; line-height:1.5; opacity:.85; }
+  .coaches { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; }
+  .coach { border-left:4px solid var(--g); padding:6px 0 6px 18px; }
+  .coach b { display:block; font-family:"Bungee", sans-serif; font-weight:400; font-size:20px; }
+  .coach span { color:var(--muted); font-size:14px; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  th, td { border-bottom:1px solid var(--line); padding:14px 8px; text-align:left; }
+  th { color:var(--g); font-family:"Bungee", sans-serif; font-weight:400; font-size:14px; }
+  td { color:#d8d8d4; }
+  .event { border:3px solid var(--g); border-radius:18px; padding:40px 32px; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:28px; background:#111; }
+  .event .k { color:var(--muted); font-size:13px; letter-spacing:2px; text-transform:uppercase; margin-bottom:6px; }
+  .event .v { font-family:"Bungee", sans-serif; font-size:24px; color:var(--w); line-height:1.2; }
+  .event .v.g { color:var(--g); }
+  .contact p { color:#bdbdb8; font-size:17px; line-height:1.8; margin:0; }
+  .cta-bar { position:fixed; left:0; right:0; bottom:0; background:var(--g); color:var(--k); text-align:center; padding:16px; z-index:10; }
+  .cta-bar a { color:var(--k); font-family:"Bungee", sans-serif; font-size:18px; text-decoration:none; border:3px solid var(--k); padding:10px 22px; display:inline-block; }
+  footer { text-align:center; color:var(--muted); font-size:13px; padding:40px 16px; border-top:1px solid var(--line); }
+  @media (max-width:700px) { nav ul { display:none; } }
+</style>
+</head>
+<body>
+
+<div class="demo"><strong>Página de demostración.</strong> Textos, precios, horarios y contacto son de ejemplo hasta confirmar los datos finales.</div>
+
+<nav>
+  <div class="logo display">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><polygon fill="#f4f4f2" points="0,0 20,17 20,43 58,43 58,17 78,0 78,37 100,50 78,63 78,100 58,85 58,60 20,60 20,85 0,100"/></svg>
+    <span>Hevrom</span>
+  </div>
+  <ul>
+    <li><a href="#clases">Clases</a></li>
+    <li><a href="#planes">Planes</a></li>
+    <li><a href="#horarios">Horarios</a></li>
+    <li><a href="#inauguracion">Inauguración</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+</nav>
+
+<div class="hero">
+  <div class="content">
+    <div class="tag">Alajuela · Costa Rica</div>
+    <h1 class="display">Ganá fuerza<br>sin excusas</h1>
+    <p>Fuerza híbrida, grupos pequeños y preparación para Hyrox, con coaches que te acompañan en cada sesión.</p>
+    <a class="btn solid" href="#inauguracion">Quiero ir a la inauguración</a>
+  </div>
+</div>
+
+<div class="strip">
+  <div>[X] miembros</div>
+  <div>[X] clases por semana</div>
+  <div>[X] coaches</div>
+</div>
+
+<section id="clases">
+  <h2 class="display">Clases</h2>
+  <div class="grid">
+    <div class="ph" style="grid-column:span 1">Foto de clase de fuerza</div>
+    <div class="cell"><h3>Fuerza híbrida</h3><p>Trabajo de fuerza combinado con acondicionamiento. Levantá fuerte, movete rápido y construí un cuerpo que responda en todas direcciones.</p></div>
+    <div class="cell"><h3>Grupos pequeños</h3><p>Clases chicas con un coach que revisa tu técnica, ajusta tu carga y conoce tus metas por nombre.</p></div>
+    <div class="cell"><h3>Hyrox</h3><p>Sesiones para atletas de Hyrox: carrera, trineo, wall balls y las estaciones que vas a encontrar el día de la competencia.</p></div>
+  </div>
+</section>
+
+<section id="planes">
+  <h2 class="display">Planes</h2>
+  <div class="plans">
+    <div class="plan"><h3>[NOMBRE DEL PLAN]</h3><div class="price">[PRECIO]<small> /mes</small></div><p>[QUÉ INCLUYE]</p></div>
+    <div class="plan hot"><h3>[NOMBRE DEL PLAN, DESTACADO]</h3><div class="price">[PRECIO]<small> /mes</small></div><p>[QUÉ INCLUYE]</p></div>
+    <div class="plan"><h3>[NOMBRE DEL PLAN]</h3><div class="price">[PRECIO]<small> /[PERIODO]</small></div><p>[QUÉ INCLUYE]</p></div>
+  </div>
+</section>
+
+<section id="horarios">
+  <h2 class="display">Horarios</h2>
+  <table>
+    <tr><th>Hora</th><th>Lunes a viernes</th><th>Sábado</th></tr>
+    <tr><td>[HORA]</td><td>Fuerza híbrida</td><td></td></tr>
+    <tr><td>[HORA]</td><td>Hyrox</td><td></td></tr>
+    <tr><td>[HORA]</td><td>Grupos pequeños</td><td>Grupos pequeños</td></tr>
+    <tr><td>[HORA]</td><td>Fuerza híbrida</td><td></td></tr>
+  </table>
+</section>
+
+<section id="inauguracion">
+  <h2 class="display">Gran inauguración</h2>
+  <div class="event">
+    <div>
+      <div class="k">Fecha y hora</div>
+      <div class="v">Domingo 15 de noviembre</div>
+      <div class="v g">9:00 AM</div>
+    </div>
+    <div>
+      <div class="k">Lugar</div>
+      <div class="v">Plaza Montenegro</div>
+    </div>
+    <div>
+      <div class="k">Inicio de clases</div>
+      <div class="v g">Lunes 16 de noviembre</div>
+    </div>
+  </div>
+  <p style="margin-top:28px;color:#bdbdb8;font-size:17px;line-height:1.6">¡Te invitamos a pasar un momento entrenando y conociendo el lugar! Cupos limitados, con reserva. La lista de reserva se publica pronto.</p>
+</section>
+
+<section>
+  <h2 class="display">Coaches</h2>
+  <div class="coaches">
+    <div class="coach"><b>Isael Murillo</b><span>Dueño y coach principal</span></div>
+    <div class="coach"><b>[NOMBRE]</b><span>[ESPECIALIDAD]</span></div>
+    <div class="coach"><b>[NOMBRE]</b><span>[ESPECIALIDAD]</span></div>
+  </div>
+</section>
+
+<section id="contacto" class="contact">
+  <h2 class="display">Contacto</h2>
+  <p>[DIRECCIÓN EXACTA], Alajuela, Costa Rica<br>
+  WhatsApp: [NÚMERO DE WHATSAPP]<br>
+  [HORARIO DE APERTURA]</p>
+</section>
+
+<div class="cta-bar"><a href="#inauguracion">Quiero ir a la inauguración</a></div>
+
+<footer>Hevrom Fitness Studio · Página de demostración</footer>
+
+</body>
+</html>
