@@ -79,7 +79,7 @@
   <a class="logo" href="#" aria-label="Hevrom Fitness Studio"><img src="assets/logo-hevrom-white-horizontal.png" alt="Hevrom Fitness Studio" style="display:block;height:48px;width:auto"></a>
   <button class="menu-btn" type="button" aria-label="Menú" aria-expanded="false" onclick="var n=this.parentNode;n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">&#9776;</button>
   <ul>
-    <li><a href="#clases">Clases</a></li>
+    <li><a href="#servicios">Servicios</a></li>
     <li><a href="#planes">Planes</a></li>
     <li><a href="#horarios">Horarios</a></li>
     <li><a href="#contacto">Contacto</a></li>
@@ -98,13 +98,12 @@
   </div>
 </div>
 
-<section id="clases">
-  <h2 class="display">Clases</h2>
-  <div class="grid">
-    <div class="cell" style="background-image:linear-gradient(rgba(12,12,12,.55),rgba(12,12,12,.9)),url('assets/sesiones-personales.jpg');background-size:cover;background-position:center;min-height:260px;display:flex;flex-direction:column;justify-content:flex-end;"><h3>Sesiones personales</h3><p>Sesiones uno a uno con un coach, incluidas en el [PLAN].</p></div>
-    <div class="cell"><h3>Fuerza híbrida</h3><p>Trabajo de fuerza combinado con acondicionamiento. Levantá fuerte, movete rápido y construí un cuerpo que responda en todas direcciones.</p></div>
-    <div class="cell" style="background-image:linear-gradient(rgba(12,12,12,.55),rgba(12,12,12,.9)),url('assets/clases-kettlebell-clean.jpg');background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:flex-end;"><h3>Grupos pequeños</h3><p>Clases chicas con un coach que revisa tu técnica, ajusta tu carga y conoce tus metas por nombre.</p></div>
-    <div class="cell"><h3>Hyrox</h3><p>Sesiones para atletas de Hyrox: carrera, trineo, wall balls y las estaciones que vas a encontrar el día de la competencia.</p></div>
+<section id="servicios">
+  <h2 class="display">Nuestros servicios</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px">
+    <a href="servicios/clases-grupales/" class="cell" style="display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;padding:28px;text-decoration:none;color:var(--w);border:2px solid var(--line);background-size:cover;background-position:center;background-image:linear-gradient(rgba(12,12,12,.55),rgba(12,12,12,.9)),url('assets/clases-kettlebell-clean.jpg');"><h3 class="display" style="color:var(--g);font-size:22px;font-weight:400;margin:0 0 10px">Clases grupales</h3><p style="margin:0;color:#d8d8d4;font-size:15px;line-height:1.5">Clases chicas con un coach que revisa tu técnica, ajusta tu carga y conoce tus metas por nombre.</p><span style="margin-top:16px;color:var(--g);font-family:'Bungee',sans-serif;font-size:13px">Ver detalles &rarr;</span></a>
+    <a href="servicios/entrenamiento-personal/" class="cell" style="display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;padding:28px;text-decoration:none;color:var(--w);border:2px solid var(--line);background-size:cover;background-position:center;background-image:linear-gradient(rgba(12,12,12,.55),rgba(12,12,12,.9)),url('assets/sesiones-personales.jpg');"><h3 class="display" style="color:var(--g);font-size:22px;font-weight:400;margin:0 0 10px">Entrenamiento personal</h3><p style="margin:0;color:#d8d8d4;font-size:15px;line-height:1.5">Sesiones uno a uno con un coach, incluidas en el [PLAN].</p><span style="margin-top:16px;color:var(--g);font-family:'Bungee',sans-serif;font-size:13px">Ver detalles &rarr;</span></a>
+    <a href="servicios/preparacion-hyrox/" class="cell" style="display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;padding:28px;text-decoration:none;color:var(--w);border:2px solid var(--line);background-size:cover;background-position:center;background-color:#151515;"><h3 class="display" style="color:var(--g);font-size:22px;font-weight:400;margin:0 0 10px">Preparación para Hyrox</h3><p style="margin:0;color:#d8d8d4;font-size:15px;line-height:1.5">Sesiones para atletas de Hyrox: carrera, trineo, wall balls y las estaciones que vas a encontrar el día de la competencia.</p><span style="margin-top:16px;color:var(--g);font-family:'Bungee',sans-serif;font-size:13px">Ver detalles &rarr;</span></a>
   </div>
 </section>
 
