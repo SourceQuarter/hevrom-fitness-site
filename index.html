@@ -17,7 +17,7 @@
   * { box-sizing:border-box; }
   body { margin:0; font-family:"Inter", system-ui, sans-serif; background:var(--k); color:var(--w); padding-bottom:64px; }
   .display { font-family:"Bungee", "Impact", sans-serif; font-weight:400; letter-spacing:.5px; text-transform:uppercase; }
-  nav { display:flex; justify-content:space-between; align-items:center; padding:18px 28px; background:var(--k); border-bottom:1px solid var(--line); }
+  nav { position:sticky; top:0; z-index:20; display:flex; justify-content:space-between; align-items:center; padding:18px 28px; background:var(--k); border-bottom:1px solid var(--line); }
   nav .logo { color:var(--w); font-size:20px; display:flex; align-items:center; gap:12px; }
   nav .logo svg { width:30px; height:30px; }
   nav ul { display:flex; gap:28px; list-style:none; margin:0; padding:0; }
