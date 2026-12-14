@@ -17,10 +17,10 @@
   * { box-sizing:border-box; }
   body { margin:0; font-family:"Inter", system-ui, sans-serif; background:var(--k); color:var(--w); padding-bottom:64px; }
   .display { font-family:"Bungee", "Impact", sans-serif; font-weight:400; letter-spacing:.5px; text-transform:uppercase; }
-  nav { position:sticky; top:0; z-index:20; display:flex; justify-content:space-between; align-items:center; padding:18px 28px; background:var(--k); border-bottom:1px solid var(--line); }
+  nav { position:sticky; top:0; z-index:20; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:14px; padding:18px 28px 16px; background:var(--k); border-bottom:1px solid var(--line); }
   nav .logo { color:var(--w); font-size:20px; display:flex; align-items:center; gap:12px; }
   nav .logo svg { display:block; }
-  nav ul { display:flex; gap:28px; list-style:none; margin:0; padding:0; }
+  nav ul { display:flex; gap:28px; flex-wrap:wrap; justify-content:center; list-style:none; margin:0; padding:0; }
   nav a { color:var(--g); text-decoration:none; font-family:"Bungee", sans-serif; font-size:14px; }
   .hero { min-height:88vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:60px 20px; position:relative; overflow:hidden;
     background:radial-gradient(ellipse at 50% 40%, #1d2a08 0%, #0c0c0c 60%); }
@@ -65,7 +65,7 @@
   footer { text-align:center; color:var(--muted); font-size:13px; padding:40px 16px; border-top:1px solid var(--line); }
   .menu-btn { display:none; background:none; border:2px solid var(--g); color:var(--g); width:44px; height:44px; cursor:pointer; font-size:22px; line-height:1; }
   @media (max-width:700px) {
-    .menu-btn { display:block; margin-left:auto; }
+    .menu-btn { display:block; margin:0 auto; }
     nav ul { display:none; position:absolute; top:100%; left:0; right:0; flex-direction:column; gap:0; background:var(--k); border-bottom:1px solid var(--line); }
     nav.open ul { display:flex; }
     nav ul li a { display:block; padding:16px 28px; border-top:1px solid var(--line); }
