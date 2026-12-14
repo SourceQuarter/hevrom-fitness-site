@@ -19,7 +19,7 @@
   .display { font-family:"Bungee", "Impact", sans-serif; font-weight:400; letter-spacing:.5px; text-transform:uppercase; }
   nav { position:sticky; top:0; z-index:20; display:flex; justify-content:space-between; align-items:center; padding:18px 28px; background:var(--k); border-bottom:1px solid var(--line); }
   nav .logo { color:var(--w); font-size:20px; display:flex; align-items:center; gap:12px; }
-  nav .logo svg { width:30px; height:30px; }
+  nav .logo svg { display:block; }
   nav ul { display:flex; gap:28px; list-style:none; margin:0; padding:0; }
   nav a { color:var(--g); text-decoration:none; font-family:"Bungee", sans-serif; font-size:14px; }
   .hero { min-height:88vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:60px 20px; position:relative; overflow:hidden;
@@ -76,10 +76,15 @@
 
 
 <nav>
-  <div class="logo display">
-    <svg viewBox="0 0 100 100" aria-hidden="true"><polygon fill="#f4f4f2" points="0,0 20,17 20,43 58,43 58,17 78,0 78,37 100,50 78,63 78,100 58,85 58,60 20,60 20,85 0,100"/></svg>
-    <span>Hevrom</span>
-  </div>
+  <a class="logo" href="#" aria-label="Hevrom Fitness Studio">
+    <svg viewBox="0 0 250 60" role="img" aria-hidden="true" style="width:auto;height:46px">
+      <g transform="translate(0,5) scale(0.5)"><polygon fill="#f4f4f2" points="0,0 20,17 20,43 58,43 58,17 78,0 78,37 100,50 78,63 78,100 58,85 58,60 20,60 20,85 0,100"/></g>
+      <text x="62" y="36" fill="#f4f4f2" font-family="Bungee, sans-serif" font-size="30" textLength="156" lengthAdjust="spacingAndGlyphs">HEVROM</text>
+      <line x1="62" y1="47" x2="92" y2="47" stroke="#a3e635" stroke-width="2"/>
+      <text x="100" y="51" fill="#a3e635" font-family="Inter, sans-serif" font-weight="600" font-size="9.5" textLength="100" lengthAdjust="spacing">FITNESS STUDIO</text>
+      <line x1="208" y1="47" x2="238" y2="47" stroke="#a3e635" stroke-width="2"/>
+    </svg>
+  </a>
   <button class="menu-btn" type="button" aria-label="Menú" aria-expanded="false" onclick="var n=this.parentNode;n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">&#9776;</button>
   <ul>
     <li><a href="#clases">Clases</a></li>
