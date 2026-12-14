@@ -65,7 +65,9 @@
   footer { text-align:center; color:var(--muted); font-size:13px; padding:40px 16px; border-top:1px solid var(--line); }
   .menu-btn { display:none; background:none; border:2px solid var(--g); color:var(--g); width:44px; height:44px; cursor:pointer; font-size:22px; line-height:1; }
   @media (max-width:700px) {
-    .menu-btn { display:block; margin:0 auto; }
+    nav { flex-direction:row; justify-content:space-between; gap:0; padding:12px 18px; }
+    nav .logo img { height:40px !important; }
+    .menu-btn { display:block; margin:0; }
     nav ul { display:none; position:absolute; top:100%; left:0; right:0; flex-direction:column; gap:0; background:var(--k); border-bottom:1px solid var(--line); }
     nav.open ul { display:flex; }
     nav ul li a { display:block; padding:16px 28px; border-top:1px solid var(--line); }
