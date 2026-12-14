@@ -15,7 +15,7 @@
 <style>
   :root { --g:#a3e635; --k:#0c0c0c; --w:#f4f4f2; --muted:#9a9a96; --line:#2a2a2a; }
   * { box-sizing:border-box; }
-  body { margin:0; font-family:"Inter", system-ui, sans-serif; background:var(--k); color:var(--w); padding-bottom:64px; }
+  body { margin:0; font-family:"Inter", system-ui, sans-serif; background:var(--k); color:var(--w); }
   .display { font-family:"Bungee", "Impact", sans-serif; font-weight:400; letter-spacing:.5px; text-transform:uppercase; }
   nav { position:sticky; top:0; z-index:20; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:14px; padding:18px 28px 16px; background:var(--k); border-bottom:1px solid var(--line); }
   nav .logo { color:var(--w); font-size:20px; display:flex; align-items:center; gap:12px; }
@@ -60,8 +60,6 @@
   .event .v { font-family:"Bungee", sans-serif; font-size:24px; color:var(--w); line-height:1.2; }
   .event .v.g { color:var(--g); }
   .contact p { color:#bdbdb8; font-size:17px; line-height:1.8; margin:0; }
-  .cta-bar { position:fixed; left:0; right:0; bottom:0; background:var(--g); color:var(--k); text-align:center; padding:16px; z-index:10; }
-  .cta-bar a { color:var(--k); font-family:"Bungee", sans-serif; font-size:18px; text-decoration:none; border:3px solid var(--k); padding:10px 22px; display:inline-block; }
   footer { text-align:center; color:var(--muted); font-size:13px; padding:40px 16px; border-top:1px solid var(--line); }
   .menu-btn { display:none; background:none; border:2px solid var(--g); color:var(--g); width:44px; height:44px; cursor:pointer; font-size:22px; line-height:1; }
   @media (max-width:700px) {
@@ -180,8 +178,8 @@
   Lunes a viernes, según el horario de clases. <a href="#horarios" style="color:var(--g)">Ver horario</a></p>
 </section>
 
-<div class="cta-bar"><a href="#unete">Únete al gimnasio</a></div>
 
+<div style="text-align:center;padding:56px 16px;background:var(--g)"><a href="#unete" style="color:var(--k);font-family:'Bungee',sans-serif;font-size:18px;text-decoration:none;border:3px solid var(--k);padding:12px 26px;display:inline-block">Únete al gimnasio</a></div>
 <footer>Hevrom Fitness Studio · Plaza Montenegro (100 m oeste del Estadio Alejandro Morera Soto), Alajuela, Costa Rica<br><span style="display:inline-block;margin-top:8px">Powered by <a href="https://membercamp.com" target="_blank" rel="noopener" style="color:var(--g);text-decoration:none">membercamp.com</a></span></footer>
 
 </body>
