@@ -63,7 +63,13 @@
   .cta-bar { position:fixed; left:0; right:0; bottom:0; background:var(--g); color:var(--k); text-align:center; padding:16px; z-index:10; }
   .cta-bar a { color:var(--k); font-family:"Bungee", sans-serif; font-size:18px; text-decoration:none; border:3px solid var(--k); padding:10px 22px; display:inline-block; }
   footer { text-align:center; color:var(--muted); font-size:13px; padding:40px 16px; border-top:1px solid var(--line); }
-  @media (max-width:700px) { nav ul { display:none; } }
+  .menu-btn { display:none; background:none; border:2px solid var(--g); color:var(--g); width:44px; height:44px; cursor:pointer; font-size:22px; line-height:1; }
+  @media (max-width:700px) {
+    .menu-btn { display:block; margin-left:auto; }
+    nav ul { display:none; position:absolute; top:100%; left:0; right:0; flex-direction:column; gap:0; background:var(--k); border-bottom:1px solid var(--line); }
+    nav.open ul { display:flex; }
+    nav ul li a { display:block; padding:16px 28px; border-top:1px solid var(--line); }
+  }
 </style>
 </head>
 <body>
@@ -74,6 +80,7 @@
     <svg viewBox="0 0 100 100" aria-hidden="true"><polygon fill="#f4f4f2" points="0,0 20,17 20,43 58,43 58,17 78,0 78,37 100,50 78,63 78,100 58,85 58,60 20,60 20,85 0,100"/></svg>
     <span>Hevrom</span>
   </div>
+  <button class="menu-btn" type="button" aria-label="Menú" aria-expanded="false" onclick="var n=this.parentNode;n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">&#9776;</button>
   <ul>
     <li><a href="#clases">Clases</a></li>
     <li><a href="#planes">Planes</a></li>
