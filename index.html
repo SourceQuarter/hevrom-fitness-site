@@ -261,5 +261,14 @@
   <div class="fbottom"><span>© 2026 Hevrom Fitness Studio</span><span>Powered by <a href="https://membercamp.com" target="_blank" rel="noopener">membercamp.com</a></span></div>
 </footer>
 
+<script>
+  // Close the mobile menu when one of its links is chosen.
+  document.querySelector('nav ul').addEventListener('click', function (e) {
+    if (!e.target.closest('a')) return;
+    var nav = document.querySelector('nav');
+    nav.classList.remove('open');
+    document.querySelector('.menu-btn').setAttribute('aria-expanded', 'false');
+  });
+</script>
 </body>
 </html>
