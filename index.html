@@ -62,6 +62,16 @@
   .coach span { color:var(--muted); font-size:14px; }
   table { width:100%; border-collapse:collapse; font-size:15px; }
   th, td { border-bottom:1px solid var(--line); padding:14px 8px; text-align:left; }
+  .d-short { display:none; }
+  @media (max-width:700px) {
+    .d-long { display:none; } .d-short { display:inline; }
+    table { font-size:13px; }
+    th, td { padding:12px 3px; }
+    th:first-child, td:first-child { padding-left:0; width:30%; min-width:96px; }
+    th:not(:first-child), td:not(:first-child) { min-width:50px; white-space:nowrap; }
+    td:not(:first-child) { white-space:normal; text-align:center; }
+    th { font-size:12px; letter-spacing:0; }
+  }
   th { color:var(--g); font-family:"Bungee", sans-serif; font-weight:400; font-size:14px; }
   td { color:#d8d8d4; }
   .event { border:3px solid var(--g); border-radius:18px; padding:40px 32px; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:28px; background:#111; }
@@ -165,7 +175,7 @@
   <p style="color:#bdbdb8;font-size:15px;margin:-16px 0 24px">Clases grupales de 60 minutos. El estudio permanece cerrado fuera de los horarios de clase.</p>
   <div style="overflow-x:auto">
   <table>
-    <tr><th>Horario</th><th>Lunes</th><th>Martes</th><th>Miércoles</th><th>Jueves</th><th>Viernes</th></tr>
+    <tr><th>Horario</th><th><span class="d-long">Lunes</span><span class="d-short">Lun</span></th><th><span class="d-long">Martes</span><span class="d-short">Mar</span></th><th><span class="d-long">Miércoles</span><span class="d-short">Mié</span></th><th><span class="d-long">Jueves</span><span class="d-short">Jue</span></th><th><span class="d-long">Viernes</span><span class="d-short">Vie</span></th></tr>
     <tr><td>5:00 am a 6:00 am</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
     <tr><td>6:10 am a 7:10 am</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
     <tr><td>7:30 am a 8:30 am</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
