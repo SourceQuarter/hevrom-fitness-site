@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,17 +8,26 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-  :root { --g:#a3e635; --k:#0c0c0c; --w:#f4f4f2; --muted:#9a9a96; --line:#2a2a2a; }
+  :root {
+    /* Theme tokens. Dark is the default; [data-theme="light"] overrides them. */
+    --bg:var(--bg); --surface:var(--surface); --surface-2:var(--surface-2);
+    --w:var(--w); --text-2:var(--text-2); --text-3:var(--text-3);
+    --muted:var(--muted); --muted-2:var(--muted-2);
+    --line:#2a2a2a; --line-2:var(--line-2);
+    --g:#a3e635; --on-accent:var(--bg);
+    --glow:var(--glow); --overlay:var(--overlay); --overlay-strong:var(--overlay-strong);
+  }
+  .logo-on-light { display:none; }
   * { box-sizing:border-box; }
-  body { margin:0; font-family:"Inter", system-ui, sans-serif; background:var(--k); color:var(--w); }
-  nav { display:flex; flex-direction:column; align-items:center; gap:14px; padding:18px 28px 16px; background:var(--k); border-bottom:1px solid var(--line); }
+  body { margin:0; font-family:"Inter", system-ui, sans-serif; background:var(--bg); color:var(--w); }
+  nav { display:flex; flex-direction:column; align-items:center; gap:14px; padding:18px 28px 16px; background:var(--bg); border-bottom:1px solid var(--line); }
   nav img { display:block; height:48px; width:auto; }
   nav a.back { color:var(--g); text-decoration:none; font-family:"Bungee", sans-serif; font-size:14px; }
   main { max-width:860px; margin:0 auto; padding:64px 24px; }
   h1 { font-family:"Bungee", sans-serif; font-weight:400; font-size:clamp(36px,6vw,60px); line-height:1; margin:0 0 24px; text-transform:uppercase; color:var(--g); }
-  p { color:#d8d8d4; font-size:18px; line-height:1.6; }
-  .ph { background:#1a1a1a; border:2px dashed #3a3a3a; color:#7a7a76; display:flex; align-items:center; justify-content:center; padding:48px; font-size:14px; letter-spacing:.08em; text-transform:uppercase; margin:32px 0; min-height:220px; }
-  .btn { display:inline-block; background:var(--g); color:var(--k); font-family:"Bungee", sans-serif; text-decoration:none; padding:12px 22px; margin-top:16px; }
+  p { color:var(--text-2); font-size:18px; line-height:1.6; }
+  .ph { background:var(--surface-2); border:2px dashed var(--line-2); color:var(--muted-2); display:flex; align-items:center; justify-content:center; padding:48px; font-size:14px; letter-spacing:.08em; text-transform:uppercase; margin:32px 0; min-height:220px; }
+  .btn { display:inline-block; background:var(--g); color:var(--on-accent); font-family:"Bungee", sans-serif; text-decoration:none; padding:12px 22px; margin-top:16px; }
   footer { text-align:center; color:var(--muted); font-size:13px; padding:40px 16px; border-top:1px solid var(--line); }
   footer a { color:var(--g); text-decoration:none; }
 </style>
@@ -26,14 +35,14 @@
 <body>
 
 <nav>
-  <a href="../../" aria-label="Hevrom Fitness Studio, inicio"><img src="../../assets/logo-hevrom-white-horizontal.png" alt="Hevrom Fitness Studio"></a>
+  <a href="../../" aria-label="Hevrom Fitness Studio, inicio"><img class="logo-on-dark" src="../../assets/logo-hevrom-white-horizontal.png" alt="Hevrom Fitness Studio"><img class="logo-on-light" src="../../assets/logo-hevrom-black-horizontal.png" alt="Hevrom Fitness Studio"></a>
 </nav>
 
 <main>
   <div role="navigation" aria-label="breadcrumb" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:8px;font-size:14px;color:var(--muted);margin:0 0 24px;padding:0;border:0"><a href="../../" style="color:var(--g);text-decoration:none">Inicio</a> &rsaquo; <a href="../../#servicios" style="color:var(--g);text-decoration:none">Nuestros servicios</a> &rsaquo; <span>Clases grupales</span></div>
   <h1>Clases grupales</h1>
   <p style="color:var(--g);font-family:'Bungee',sans-serif;font-size:16px;margin:0 0 32px">Small group training</p>
-  <ul style="list-style:none;padding:0;margin:0 0 32px;color:#d8d8d4;font-size:18px;line-height:1.6">
+  <ul style="list-style:none;padding:0;margin:0 0 32px;color:var(--text-2);font-size:18px;line-height:1.6">
     <li style="border-left:4px solid var(--g);padding:6px 0 6px 16px;margin:0 0 18px">Trabajamos en grupos reducidos para brindarte guía técnica y ajustes personalizados durante toda la sesión.</li>
     <li style="border-left:4px solid var(--g);padding:6px 0 6px 16px;margin:0 0 18px">Entrenarás con una metodología diseñada para el grupo, efectiva, equilibrada y guiada por un coach profesional.</li>
     <li style="border-left:4px solid var(--g);padding:6px 0 6px 16px;margin:0 0 18px">Cada sesión tiene objetivos específicos para ayudarte a desarrollar fuerza, mejorar tu condición física y avanzar de forma constante.</li>

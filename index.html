@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -22,36 +22,45 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-  :root { --g:#a3e635; --k:#0c0c0c; --w:#f4f4f2; --muted:#9a9a96; --line:#2a2a2a; }
+  :root {
+    /* Theme tokens. Dark is the default; [data-theme="light"] overrides them. */
+    --bg:var(--bg); --surface:var(--surface); --surface-2:var(--surface-2);
+    --w:var(--w); --text-2:var(--text-2); --text-3:var(--text-3);
+    --muted:var(--muted); --muted-2:var(--muted-2);
+    --line:#2a2a2a; --line-2:var(--line-2);
+    --g:#a3e635; --on-accent:var(--bg);
+    --glow:var(--glow); --overlay:var(--overlay); --overlay-strong:var(--overlay-strong);
+  }
+  .logo-on-light { display:none; }
   * { box-sizing:border-box; }
-  body { margin:0; font-family:"Inter", system-ui, sans-serif; background:var(--k); color:var(--w); }
+  body { margin:0; font-family:"Inter", system-ui, sans-serif; background:var(--bg); color:var(--w); }
   .display { font-family:"Bungee", "Impact", sans-serif; font-weight:400; letter-spacing:.5px; text-transform:uppercase; }
-  nav { position:sticky; top:0; z-index:20; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:14px; padding:18px 28px 16px; background:var(--k); border-bottom:1px solid var(--line); }
+  nav { position:sticky; top:0; z-index:20; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:14px; padding:18px 28px 16px; background:var(--bg); border-bottom:1px solid var(--line); }
   nav .logo { color:var(--w); font-size:20px; display:flex; align-items:center; gap:12px; }
   nav .logo svg { display:block; }
   nav ul { display:flex; gap:28px; flex-wrap:wrap; justify-content:center; list-style:none; margin:0; padding:0; }
   nav a { color:var(--g); text-decoration:none; font-family:"Bungee", sans-serif; font-size:14px; }
   .hero { min-height:88vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:60px 20px; position:relative; overflow:hidden;
-    background:radial-gradient(ellipse at 50% 40%, #1d2a08 0%, #0c0c0c 60%); }
+    background:radial-gradient(ellipse at 50% 40%, var(--glow) 0%, var(--bg) 60%); }
   .hero video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:.35; z-index:0; }
   .hero .content { position:relative; z-index:1; }
   .hero h1 { color:var(--g); font-size:clamp(44px, 9vw, 110px); line-height:.95; margin:0 0 24px; }
-  .hero p { max-width:560px; color:#d8d8d4; font-size:18px; line-height:1.5; margin:0 auto 30px; }
+  .hero p { max-width:560px; color:var(--text-2); font-size:18px; line-height:1.5; margin:0 auto 30px; }
   .tag { color:var(--muted); font-size:13px; letter-spacing:3px; text-transform:uppercase; margin-bottom:18px; }
   .btn { display:inline-block; border:3px solid var(--g); color:var(--g); font-family:"Bungee", sans-serif; font-size:18px; padding:12px 24px; text-decoration:none; }
-  .btn.solid { background:var(--g); color:var(--k); }
-  .strip { background:var(--g); color:var(--k); display:flex; justify-content:center; gap:40px; flex-wrap:wrap; padding:22px 20px; }
+  .btn.solid { background:var(--g); color:var(--on-accent); }
+  .strip { background:var(--g); color:var(--on-accent); display:flex; justify-content:center; gap:40px; flex-wrap:wrap; padding:22px 20px; }
   .strip div { font-family:"Bungee", sans-serif; font-size:20px; }
   section { padding:80px 28px; max-width:1100px; margin:0 auto; }
   h2 { color:var(--g); font-size:clamp(30px, 5vw, 52px); margin:0 0 32px; line-height:1; }
   .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:2px; background:var(--line); border:2px solid var(--line); }
-  .cell { background:var(--k); padding:30px 24px; }
+  .cell { background:var(--bg); padding:30px 24px; }
   .cell h3 { font-family:"Bungee", sans-serif; font-weight:400; color:var(--g); margin:0 0 10px; font-size:22px; }
-  .cell p { margin:0; color:#bdbdb8; line-height:1.5; font-size:15px; }
-  .ph { background:#1a1a1a; border:2px dashed #3a3a3a; color:#7a7a76; display:flex; align-items:center; justify-content:center; text-align:center; padding:24px; min-height:220px; font-size:14px; letter-spacing:.08em; text-transform:uppercase; }
+  .cell p { margin:0; color:var(--text-3); line-height:1.5; font-size:15px; }
+  .ph { background:var(--surface-2); border:2px dashed var(--line-2); color:var(--muted-2); display:flex; align-items:center; justify-content:center; text-align:center; padding:24px; min-height:220px; font-size:14px; letter-spacing:.08em; text-transform:uppercase; }
   .plans { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; }
   .plan { border:2px solid var(--line); padding:32px 26px; }
-  .plan.hot { background:var(--g); color:var(--k); border-color:var(--g); }
+  .plan.hot { background:var(--g); color:var(--on-accent); border-color:var(--g); }
   .plan h3 { font-family:"Bungee", sans-serif; font-weight:400; margin:0 0 12px; font-size:22px; }
   .price { font-family:"Bungee", sans-serif; font-size:40px; margin:6px 0 14px; }
   .price small { font-family:"Inter", sans-serif; font-size:14px; font-weight:600; opacity:.7; }
@@ -73,17 +82,17 @@
     th { font-size:12px; letter-spacing:0; }
   }
   th { color:var(--g); font-family:"Bungee", sans-serif; font-weight:400; font-size:14px; }
-  td { color:#d8d8d4; }
-  .event { border:3px solid var(--g); border-radius:18px; padding:40px 32px; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:28px; background:#111; }
+  td { color:var(--text-2); }
+  .event { border:3px solid var(--g); border-radius:18px; padding:40px 32px; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:28px; background:var(--surface); }
   .event .k { color:var(--muted); font-size:13px; letter-spacing:2px; text-transform:uppercase; margin-bottom:6px; }
   .event .v { font-family:"Bungee", sans-serif; font-size:24px; color:var(--w); line-height:1.2; }
   .event .v.g { color:var(--g); }
-  .contact p { color:#bdbdb8; font-size:17px; line-height:1.8; margin:0; }
+  .contact p { color:var(--text-3); font-size:17px; line-height:1.8; margin:0; }
   footer { color:var(--muted); font-size:15px; padding:56px 18px 28px; border-top:1px solid var(--line); }
   footer .fgrid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:40px; max-width:1100px; margin:0 auto; align-items:center; }
   footer h4 { font-family:"Bungee", sans-serif; font-weight:400; font-size:13px; letter-spacing:3px; color:var(--muted); margin:0 0 18px; }
-  footer p { margin:0; line-height:1.7; color:#bdbdb8; }
-  footer .frow { display:flex; gap:12px; align-items:flex-start; margin:0 0 14px; line-height:1.6; color:#bdbdb8; }
+  footer p { margin:0; line-height:1.7; color:var(--text-3); }
+  footer .frow { display:flex; gap:12px; align-items:flex-start; margin:0 0 14px; line-height:1.6; color:var(--text-3); }
   footer a { color:var(--g); text-decoration:none; }
   footer .fbottom { max-width:1100px; margin:40px auto 0; padding-top:20px; border-top:1px solid var(--line); display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; font-size:13px; }
   .menu-btn { display:none; background:none; border:2px solid var(--g); color:var(--g); width:44px; height:44px; cursor:pointer; font-size:22px; line-height:1; }
@@ -91,7 +100,7 @@
     nav { flex-direction:row; justify-content:center; gap:0; padding:12px 18px; }
     nav .logo img { height:40px !important; }
     .menu-btn { display:block; position:absolute; right:18px; top:50%; transform:translateY(-50%); margin:0; }
-    nav ul { display:none; position:absolute; top:100%; left:0; right:0; flex-direction:column; gap:0; background:var(--k); border-bottom:1px solid var(--line); }
+    nav ul { display:none; position:absolute; top:100%; left:0; right:0; flex-direction:column; gap:0; background:var(--bg); border-bottom:1px solid var(--line); }
     nav.open ul { display:flex; }
     nav ul li a { display:block; padding:16px 28px; border-top:1px solid var(--line); }
   }
@@ -101,7 +110,7 @@
   .enfoque-rev { grid-template-columns:2fr 1fr; }
   @media (max-width:700px) { .enfoque, .enfoque-rev { grid-template-columns:1fr; } }
   .login-btn { position:absolute; right:28px; top:24px; border:2px solid var(--g); color:var(--g); font-family:"Bungee", sans-serif; font-size:13px; padding:9px 14px; text-decoration:none; white-space:nowrap; }
-  .login-btn:hover { background:var(--g); color:var(--k); }
+  .login-btn:hover { background:var(--g); color:var(--on-accent); }
   .login-li { display:none; }
   @media (max-width:700px) { .login-btn { display:none; } .login-li { display:block; } .login-li a { color:var(--g); } }
 </style>
@@ -110,7 +119,7 @@
 
 
 <nav>
-  <a class="logo" href="#" aria-label="Hevrom Fitness Studio"><img src="assets/logo-hevrom-white-horizontal.png" alt="Hevrom Fitness Studio" style="display:block;height:48px;width:auto"></a>
+  <a class="logo" href="#" aria-label="Hevrom Fitness Studio"><img class="logo-on-dark" src="assets/logo-hevrom-white-horizontal.png" alt="Hevrom Fitness Studio" style="display:block;height:48px;width:auto"><img class="logo-on-light" src="assets/logo-hevrom-black-horizontal.png" alt="Hevrom Fitness Studio" style="display:block;height:48px;width:auto"></a>
   <a class="login-btn" href="https://hevrom-fitness.membercamp.com/sign-in">Ingreso de miembros</a>
   <button class="menu-btn" type="button" aria-label="Menú" aria-expanded="false" onclick="var n=this.parentNode;n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">&#9776;</button>
   <ul>
@@ -137,9 +146,9 @@
 <section id="servicios">
   <h2 class="display">Nuestros servicios</h2>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px">
-    <a href="servicios/clases-grupales/" class="cell" style="display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;padding:28px;text-decoration:none;color:var(--w);border:2px solid var(--line);background-size:cover;background-position:center;background-image:linear-gradient(rgba(12,12,12,.55),rgba(12,12,12,.9)),url('assets/clases-kettlebell-clean.jpg');"><h3 class="display" style="color:var(--g);font-size:22px;font-weight:400;margin:0 0 10px">Clases grupales</h3><p style="margin:0;color:#d8d8d4;font-size:15px;line-height:1.5">Clases chicas con un coach que revisa tu técnica, ajusta tu carga y conoce tus metas por nombre.</p><span style="margin-top:16px;color:var(--g);font-family:'Bungee',sans-serif;font-size:13px">Ver detalles &rarr;</span></a>
-    <a href="servicios/entrenamiento-personal/" class="cell" style="display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;padding:28px;text-decoration:none;color:var(--w);border:2px solid var(--line);background-size:cover;background-position:center;background-image:linear-gradient(rgba(12,12,12,.55),rgba(12,12,12,.9)),url('assets/servicio-entrenamiento-personal.jpg');"><h3 class="display" style="color:var(--g);font-size:22px;font-weight:400;margin:0 0 10px">Entrenamiento personal</h3><p style="margin:0;color:#d8d8d4;font-size:15px;line-height:1.5">Sesiones uno a uno con un coach, incluidas en el [PLAN].</p><span style="margin-top:16px;color:var(--g);font-family:'Bungee',sans-serif;font-size:13px">Ver detalles &rarr;</span></a>
-    <a href="servicios/preparacion-hyrox/" class="cell" style="display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;padding:28px;text-decoration:none;color:var(--w);border:2px solid var(--line);background-size:cover;background-position:center;background-image:linear-gradient(rgba(12,12,12,.55),rgba(12,12,12,.9)),url('assets/servicio-hyrox.jpg');"><h3 class="display" style="color:var(--g);font-size:22px;font-weight:400;margin:0 0 10px">Preparación para Hyrox</h3><p style="margin:0;color:#d8d8d4;font-size:15px;line-height:1.5">Sesiones para atletas de Hyrox: carrera, trineo, wall balls y las estaciones que vas a encontrar el día de la competencia.</p><span style="margin-top:16px;color:var(--g);font-family:'Bungee',sans-serif;font-size:13px">Ver detalles &rarr;</span></a>
+    <a href="servicios/clases-grupales/" class="cell" style="display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;padding:28px;text-decoration:none;color:var(--w);border:2px solid var(--line);background-size:cover;background-position:center;background-image:linear-gradient(var(--overlay),var(--overlay-strong)),url('assets/clases-kettlebell-clean.jpg');"><h3 class="display" style="color:var(--g);font-size:22px;font-weight:400;margin:0 0 10px">Clases grupales</h3><p style="margin:0;color:var(--text-2);font-size:15px;line-height:1.5">Clases chicas con un coach que revisa tu técnica, ajusta tu carga y conoce tus metas por nombre.</p><span style="margin-top:16px;color:var(--g);font-family:'Bungee',sans-serif;font-size:13px">Ver detalles &rarr;</span></a>
+    <a href="servicios/entrenamiento-personal/" class="cell" style="display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;padding:28px;text-decoration:none;color:var(--w);border:2px solid var(--line);background-size:cover;background-position:center;background-image:linear-gradient(var(--overlay),var(--overlay-strong)),url('assets/servicio-entrenamiento-personal.jpg');"><h3 class="display" style="color:var(--g);font-size:22px;font-weight:400;margin:0 0 10px">Entrenamiento personal</h3><p style="margin:0;color:var(--text-2);font-size:15px;line-height:1.5">Sesiones uno a uno con un coach, incluidas en el [PLAN].</p><span style="margin-top:16px;color:var(--g);font-family:'Bungee',sans-serif;font-size:13px">Ver detalles &rarr;</span></a>
+    <a href="servicios/preparacion-hyrox/" class="cell" style="display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;padding:28px;text-decoration:none;color:var(--w);border:2px solid var(--line);background-size:cover;background-position:center;background-image:linear-gradient(var(--overlay),var(--overlay-strong)),url('assets/servicio-hyrox.jpg');"><h3 class="display" style="color:var(--g);font-size:22px;font-weight:400;margin:0 0 10px">Preparación para Hyrox</h3><p style="margin:0;color:var(--text-2);font-size:15px;line-height:1.5">Sesiones para atletas de Hyrox: carrera, trineo, wall balls y las estaciones que vas a encontrar el día de la competencia.</p><span style="margin-top:16px;color:var(--g);font-family:'Bungee',sans-serif;font-size:13px">Ver detalles &rarr;</span></a>
   </div>
 </section>
 
@@ -147,15 +156,15 @@
   <h2 class="display">Nuestro enfoque de entrenamiento</h2>
   <div class="enfoque">
     <img class="enfoque-img" src="assets/enfoque-fuerza-2.png" alt="Entrenamiento de fuerza con barra en el studio">
-    <div><h3 class="display" style="font-size:22px;font-weight:400;color:var(--g);margin:0 0 12px">🏋️ Entrenamiento de fuerza</h3><p style="color:#d8d8d4;font-size:17px;line-height:1.6;margin:0">Desarrolla fuerza mediante una programación progresiva diseñada para mejorar la técnica, aumentar tu capacidad física y construir una base sólida para tu rendimiento.</p></div>
+    <div><h3 class="display" style="font-size:22px;font-weight:400;color:var(--g);margin:0 0 12px">🏋️ Entrenamiento de fuerza</h3><p style="color:var(--text-2);font-size:17px;line-height:1.6;margin:0">Desarrolla fuerza mediante una programación progresiva diseñada para mejorar la técnica, aumentar tu capacidad física y construir una base sólida para tu rendimiento.</p></div>
   </div>
   <div class="enfoque enfoque-rev">
-    <div><h3 class="display" style="font-size:22px;font-weight:400;color:var(--g);margin:0 0 12px">⚡ Entrenamiento híbrido</h3><p style="color:#d8d8d4;font-size:17px;line-height:1.6;margin:0">Una combinación de fuerza, potencia y acondicionamiento físico diseñada para mejorar tu rendimiento de forma integral.</p></div>
+    <div><h3 class="display" style="font-size:22px;font-weight:400;color:var(--g);margin:0 0 12px">⚡ Entrenamiento híbrido</h3><p style="color:var(--text-2);font-size:17px;line-height:1.6;margin:0">Una combinación de fuerza, potencia y acondicionamiento físico diseñada para mejorar tu rendimiento de forma integral.</p></div>
     <img class="enfoque-img" src="assets/enfoque-hibrido.png" alt="Entrenamiento híbrido con cuerda y kettlebells en el studio">
   </div>
   <div class="enfoque">
     <img class="enfoque-img" src="assets/enfoque-muscular-5.png" alt="Dos personas empujando trineos de entrenamiento en el studio">
-    <div><h3 class="display" style="font-size:22px;font-weight:400;color:var(--g);margin:0 0 12px">💪 Desarrollo muscular</h3><p style="color:#d8d8d4;font-size:17px;line-height:1.6;margin:0">Entrenamientos enfocados en aumentar la masa muscular mediante una planificación estructurada, adaptable a diferentes niveles de experiencia y objetivos.</p></div>
+    <div><h3 class="display" style="font-size:22px;font-weight:400;color:var(--g);margin:0 0 12px">💪 Desarrollo muscular</h3><p style="color:var(--text-2);font-size:17px;line-height:1.6;margin:0">Entrenamientos enfocados en aumentar la masa muscular mediante una planificación estructurada, adaptable a diferentes niveles de experiencia y objetivos.</p></div>
   </div>
 </section>
 
@@ -167,12 +176,12 @@
     <div class="plan hot"><h3>3 veces por semana</h3><div class="price">₡38.990<small> /mes</small></div><p>Tres clases a la semana. Incluye 1 clase extra gratis al mes, adicional a tu plan.</p></div>
     <div class="plan"><h3>Ilimitado</h3><div class="price">₡42.990<small> /mes</small></div><p>Clases ilimitadas. Incluye 1 visita gratis al mes para un acompañante.</p></div>
   </div>
-  <p style="color:#bdbdb8;font-size:15px;margin:28px 0 0">Matrícula: ₡15.000 (100% gratis en noviembre, diciembre y enero). Tu primera clase de prueba es gratis.</p>
+  <p style="color:var(--text-3);font-size:15px;margin:28px 0 0">Matrícula: ₡15.000 (100% gratis en noviembre, diciembre y enero). Tu primera clase de prueba es gratis.</p>
 </section>
 
 <section id="horarios">
   <h2 class="display">Horarios</h2>
-  <p style="color:#bdbdb8;font-size:15px;margin:-16px 0 24px">Clases grupales de 60 minutos. El estudio permanece cerrado fuera de los horarios de clase.</p>
+  <p style="color:var(--text-3);font-size:15px;margin:-16px 0 24px">Clases grupales de 60 minutos. El estudio permanece cerrado fuera de los horarios de clase.</p>
   <div style="overflow-x:auto">
   <table>
     <tr><th>Horario</th><th><span class="d-long">Lunes</span><span class="d-short">Lun</span></th><th><span class="d-long">Martes</span><span class="d-short">Mar</span></th><th><span class="d-long">Miércoles</span><span class="d-short">Mié</span></th><th><span class="d-long">Jueves</span><span class="d-short">Jue</span></th><th><span class="d-long">Viernes</span><span class="d-short">Vie</span></th></tr>
@@ -191,8 +200,8 @@
 <section id="unete">
   <h2 class="display">Únete a Hevrom</h2>
   <p style="color:var(--g);font-family:'Bungee',sans-serif;font-size:22px;line-height:1.3;max-width:640px;margin:0 0 16px">Más que entrenar, construimos comunidad.</p>
-  <p style="color:#d8d8d4;font-size:18px;line-height:1.6;max-width:640px;margin:0 0 28px">Entrenamiento con propósito, con coaches que te acompañan en cada sesión.</p>
-  <p style="color:#d8d8d4;font-size:18px;line-height:1.6;max-width:640px;margin:0 0 28px">Ya estamos entrenando. Escribinos por WhatsApp, contanos tu meta y te ayudamos a elegir la clase y el horario que mejor te quedan.</p>
+  <p style="color:var(--text-2);font-size:18px;line-height:1.6;max-width:640px;margin:0 0 28px">Entrenamiento con propósito, con coaches que te acompañan en cada sesión.</p>
+  <p style="color:var(--text-2);font-size:18px;line-height:1.6;max-width:640px;margin:0 0 28px">Ya estamos entrenando. Escribinos por WhatsApp, contanos tu meta y te ayudamos a elegir la clase y el horario que mejor te quedan.</p>
   <div style="display:flex;gap:16px;flex-wrap:wrap">
     <a class="btn solid" href="https://wa.me/50672754036">Escribinos por WhatsApp</a>
     <a class="btn" href="#horarios">Ver horarios</a>
@@ -218,11 +227,11 @@
   <p><strong>Dirección:</strong> 📍 Plaza Montenegro (100 m oeste del Estadio Alejandro Morera Soto). Alajuela, Costa Rica</p>
   <div style="display:flex;gap:24px;flex-wrap:wrap;margin:0 0 24px">
     <a href="https://waze.com/ul?q=Plaza%20Montenegro%20Alajuela%20Costa%20Rica" target="_blank" rel="noopener" aria-label="Llegar con Waze" style="display:flex;align-items:center;gap:10px;color:var(--g);text-decoration:none;font-family:'Bungee',sans-serif;font-size:14px">
-      <svg viewBox="0 0 24 24" width="36" height="36" aria-hidden="true"><path fill="#a3e635" d="M13.218 0C9.915 0 6.835 1.49 4.723 4.148c-1.515 1.913-2.31 4.272-2.31 6.706v1.739c0 .894-.62 1.738-1.862 1.813-.298.025-.547.224-.547.522-.05.82.82 2.31 2.012 3.502.82.844 1.788 1.515 2.832 2.036a3 3 0 0 0 2.955 3.528 2.966 2.966 0 0 0 2.931-2.385h2.509c.323 1.689 2.086 2.856 3.974 2.21 1.64-.546 2.36-2.409 1.763-3.924a12.84 12.84 0 0 0 1.838-1.465 10.73 10.73 0 0 0 3.18-7.65c0-2.882-1.118-5.589-3.155-7.625A10.899 10.899 0 0 0 13.218 0zm0 1.217c2.558 0 4.967.994 6.78 2.807a9.525 9.525 0 0 1 2.807 6.78A9.526 9.526 0 0 1 20 17.585a9.647 9.647 0 0 1-6.78 2.807h-2.46a3.008 3.008 0 0 0-2.93-2.41 3.03 3.03 0 0 0-2.534 1.367v.024a8.945 8.945 0 0 1-2.41-1.788c-.844-.844-1.316-1.614-1.515-2.11a2.858 2.858 0 0 0 1.441-.846 2.959 2.959 0 0 0 .795-2.036v-1.789c0-2.11.696-4.197 2.012-5.861 1.863-2.385 4.62-3.726 7.6-3.726zm-2.41 5.986a1.192 1.192 0 0 0-1.191 1.192 1.192 1.192 0 0 0 1.192 1.193A1.192 1.192 0 0 0 12 8.395a1.192 1.192 0 0 0-1.192-1.192zm7.204 0a1.192 1.192 0 0 0-1.192 1.192 1.192 1.192 0 0 0 1.192 1.193 1.192 1.192 0 0 0 1.192-1.193 1.192 1.192 0 0 0-1.192-1.192zm-7.377 4.769a.596.596 0 0 0-.546.845 4.813 4.813 0 0 0 4.346 2.757 4.77 4.77 0 0 0 4.347-2.757.596.596 0 0 0-.547-.845h-.025a.561.561 0 0 0-.521.348 3.59 3.59 0 0 1-3.254 2.061 3.591 3.591 0 0 1-3.254-2.061.64.64 0 0 0-.546-.348z"/></svg>
+      <svg viewBox="0 0 24 24" width="36" height="36" aria-hidden="true"><path style="fill:var(--g)" d="M13.218 0C9.915 0 6.835 1.49 4.723 4.148c-1.515 1.913-2.31 4.272-2.31 6.706v1.739c0 .894-.62 1.738-1.862 1.813-.298.025-.547.224-.547.522-.05.82.82 2.31 2.012 3.502.82.844 1.788 1.515 2.832 2.036a3 3 0 0 0 2.955 3.528 2.966 2.966 0 0 0 2.931-2.385h2.509c.323 1.689 2.086 2.856 3.974 2.21 1.64-.546 2.36-2.409 1.763-3.924a12.84 12.84 0 0 0 1.838-1.465 10.73 10.73 0 0 0 3.18-7.65c0-2.882-1.118-5.589-3.155-7.625A10.899 10.899 0 0 0 13.218 0zm0 1.217c2.558 0 4.967.994 6.78 2.807a9.525 9.525 0 0 1 2.807 6.78A9.526 9.526 0 0 1 20 17.585a9.647 9.647 0 0 1-6.78 2.807h-2.46a3.008 3.008 0 0 0-2.93-2.41 3.03 3.03 0 0 0-2.534 1.367v.024a8.945 8.945 0 0 1-2.41-1.788c-.844-.844-1.316-1.614-1.515-2.11a2.858 2.858 0 0 0 1.441-.846 2.959 2.959 0 0 0 .795-2.036v-1.789c0-2.11.696-4.197 2.012-5.861 1.863-2.385 4.62-3.726 7.6-3.726zm-2.41 5.986a1.192 1.192 0 0 0-1.191 1.192 1.192 1.192 0 0 0 1.192 1.193A1.192 1.192 0 0 0 12 8.395a1.192 1.192 0 0 0-1.192-1.192zm7.204 0a1.192 1.192 0 0 0-1.192 1.192 1.192 1.192 0 0 0 1.192 1.193 1.192 1.192 0 0 0 1.192-1.193 1.192 1.192 0 0 0-1.192-1.192zm-7.377 4.769a.596.596 0 0 0-.546.845 4.813 4.813 0 0 0 4.346 2.757 4.77 4.77 0 0 0 4.347-2.757.596.596 0 0 0-.547-.845h-.025a.561.561 0 0 0-.521.348 3.59 3.59 0 0 1-3.254 2.061 3.591 3.591 0 0 1-3.254-2.061.64.64 0 0 0-.546-.348z"/></svg>
       <span>Llegar con Waze</span>
     </a>
     <a href="https://www.google.com/maps/search/?api=1&amp;query=Plaza+Montenegro+Alajuela+Costa+Rica" target="_blank" rel="noopener" aria-label="Llegar con Google Maps" style="display:flex;align-items:center;gap:10px;color:var(--g);text-decoration:none;font-family:'Bungee',sans-serif;font-size:14px">
-      <svg viewBox="0 0 24 24" width="36" height="36" aria-hidden="true"><path fill="#a3e635" d="M19.527 4.799c1.212 2.608.937 5.678-.405 8.173-1.101 2.047-2.744 3.74-4.098 5.614-.619.858-1.244 1.75-1.669 2.727-.141.325-.263.658-.383.992-.121.333-.224.673-.34 1.008-.109.314-.236.684-.627.687h-.007c-.466-.001-.579-.53-.695-.887-.284-.874-.581-1.713-1.019-2.525-.51-.944-1.145-1.817-1.79-2.671L19.527 4.799zM8.545 7.705l-3.959 4.707c.724 1.54 1.821 2.863 2.871 4.18.247.31.494.622.737.936l4.984-5.925-.029.01c-1.741.601-3.691-.291-4.392-1.987a3.377 3.377 0 0 1-.209-.716c-.063-.437-.077-.761-.004-1.198l.001-.007zM5.492 3.149l-.003.004c-1.947 2.466-2.281 5.88-1.117 8.77l4.785-5.689-.058-.05-3.607-3.035zM14.661.436l-3.838 4.563a.295.295 0 0 1 .027-.01c1.6-.551 3.403.15 4.22 1.626.176.319.323.683.377 1.045.068.446.085.773.012 1.22l-.003.016 3.836-4.561A8.382 8.382 0 0 0 14.67.439l-.009-.003zM9.466 5.868L14.162.285l-.047-.012A8.31 8.31 0 0 0 11.986 0a8.439 8.439 0 0 0-6.169 2.766l-.016.018 3.665 3.084z"/></svg>
+      <svg viewBox="0 0 24 24" width="36" height="36" aria-hidden="true"><path style="fill:var(--g)" d="M19.527 4.799c1.212 2.608.937 5.678-.405 8.173-1.101 2.047-2.744 3.74-4.098 5.614-.619.858-1.244 1.75-1.669 2.727-.141.325-.263.658-.383.992-.121.333-.224.673-.34 1.008-.109.314-.236.684-.627.687h-.007c-.466-.001-.579-.53-.695-.887-.284-.874-.581-1.713-1.019-2.525-.51-.944-1.145-1.817-1.79-2.671L19.527 4.799zM8.545 7.705l-3.959 4.707c.724 1.54 1.821 2.863 2.871 4.18.247.31.494.622.737.936l4.984-5.925-.029.01c-1.741.601-3.691-.291-4.392-1.987a3.377 3.377 0 0 1-.209-.716c-.063-.437-.077-.761-.004-1.198l.001-.007zM5.492 3.149l-.003.004c-1.947 2.466-2.281 5.88-1.117 8.77l4.785-5.689-.058-.05-3.607-3.035zM14.661.436l-3.838 4.563a.295.295 0 0 1 .027-.01c1.6-.551 3.403.15 4.22 1.626.176.319.323.683.377 1.045.068.446.085.773.012 1.22l-.003.016 3.836-4.561A8.382 8.382 0 0 0 14.67.439l-.009-.003zM9.466 5.868L14.162.285l-.047-.012A8.31 8.31 0 0 0 11.986 0a8.439 8.439 0 0 0-6.169 2.766l-.016.018 3.665 3.084z"/></svg>
       <span>Llegar con Google Maps</span>
     </a>
   </div>
@@ -234,15 +243,15 @@
 </section>
 
 
-<div style="text-align:center;padding:22px 16px;background:var(--g)"><a href="https://hevrom-fitness.membercamp.com/join" style="color:var(--k);font-family:'Bungee',sans-serif;font-size:15px;text-decoration:none;border:3px solid var(--k);padding:9px 20px;display:inline-block">Inscribite</a></div>
+<div style="text-align:center;padding:22px 16px;background:var(--g)"><a href="https://hevrom-fitness.membercamp.com/join" style="color:var(--on-accent);font-family:'Bungee',sans-serif;font-size:15px;text-decoration:none;border:3px solid var(--bg);padding:9px 20px;display:inline-block">Inscribite</a></div>
 <footer>
   <div class="fgrid">
     <div style="display:flex;justify-content:center">
-      <img src="assets/logo-hevrom-white.png" alt="Hevrom Fitness Studio" style="display:block;height:100px;width:auto">
+      <img class="logo-on-dark" src="assets/logo-hevrom-white.png" alt="Hevrom Fitness Studio" style="display:block;height:100px;width:auto"><img class="logo-on-light" src="assets/logo-hevrom-black.png" alt="Hevrom Fitness Studio" style="display:block;height:100px;width:auto">
     </div>
     <div>
       <h4>CONTACTO</h4>
-      <div class="frow"><span aria-hidden="true">📱</span><a href="https://wa.me/50672754036" style="color:#bdbdb8">+506 7275 4036</a></div>
+      <div class="frow"><span aria-hidden="true">📱</span><a href="https://wa.me/50672754036" style="color:var(--text-3)">+506 7275 4036</a></div>
       <div class="frow"><span aria-hidden="true">📍</span><span>Plaza Montenegro (100 m oeste del Estadio Alejandro Morera Soto), Alajuela, Costa Rica</span></div>
       <div class="frow"><span aria-hidden="true">🕔</span><span>Lunes a viernes, clases de 5:00 am a 8:10 pm · <a href="#horarios">Ver horario</a></span></div>
     </div>
