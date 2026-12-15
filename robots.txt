@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sourcequarter.github.io/hevrom-fitness-site/sitemap.xml
