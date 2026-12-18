@@ -1,39 +1,12 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-18T00:32:21.122Z",
+  "publishedAt": "2026-12-18T19:45:14.719Z",
   "sections": [
     {
       "id": "hero",
       "kind": "heading",
-      "title": "Ganá fuerza2",
+      "title": "Ganá fuerza",
       "text": "Entrenamiento de fuerza, híbrido y desarrollo muscular."
-    },
-    {
-      "id": "approach",
-      "kind": "featureRows",
-      "title": "Nuestro enfoque de entrenamiento",
-      "format": "rows",
-      "collection": {
-        "id": "approach",
-        "name": "Enfoque de entrenamiento",
-        "entries": [
-          {
-            "id": "strength",
-            "title": "Entrenamiento de fuerza",
-            "text": "Desarrolla fuerza con una programación progresiva que mejora la técnica y construye una base sólida."
-          },
-          {
-            "id": "hybrid",
-            "title": "Entrenamiento híbrido",
-            "text": "Combina fuerza y capacidad cardiovascular en una sola sesión."
-          },
-          {
-            "id": "muscle",
-            "title": "Desarrollo muscular",
-            "text": "Trabajo de volumen y control para ganar masa con una progresión medida."
-          }
-        ]
-      }
     },
     {
       "id": "services",
@@ -41,26 +14,50 @@
       "title": "Nuestros servicios",
       "format": "cards",
       "collection": {
-        "id": "services",
+        "id": "01a28a4d-1a9b-704d-9ea9-3c2a5171d157",
         "name": "Servicios",
         "entries": [
           {
-            "id": "group-classes",
+            "id": "01a28a4d-1fe8-7002-a0a9-1d68cab98003",
             "title": "Clases grupales",
-            "text": "Clases chicas con un coach que revisa tu técnica, ajusta tu carga y conoce tus metas por nombre.",
-            "detailPath": "/servicios/clases-grupales"
+            "text": "Clases chicas con un coach que revisa tu técnica, ajusta tu carga y conoce tus metas por nombre."
           },
           {
-            "id": "personal-training",
+            "id": "01a28a4d-1fe8-7003-b751-b3aa6d938735",
             "title": "Entrenamiento personal",
-            "text": "Sesiones uno a uno con un coach, incluidas en el plan.",
-            "detailPath": "/servicios/entrenamiento-personal"
+            "text": "Sesiones uno a uno con un coach, incluidas en el plan."
           },
           {
-            "id": "hyrox",
+            "id": "01a28a4d-1fe8-7004-946c-74f4c162af96",
             "title": "Preparación para Hyrox",
-            "text": "Carrera, trineo, wall balls y las estaciones que vas a encontrar el día de la competencia.",
-            "detailPath": "/servicios/preparacion-hyrox"
+            "text": "Carrera, trineo, wall balls y las estaciones que vas a encontrar el día de la competencia."
+          }
+        ]
+      }
+    },
+    {
+      "id": "approach",
+      "kind": "featureRows",
+      "title": "Nuestro enfoque de entrenamiento",
+      "format": "rows",
+      "collection": {
+        "id": "01a28a4d-1a9c-7036-ac3b-cadcc70bc78c",
+        "name": "Enfoque de entrenamiento",
+        "entries": [
+          {
+            "id": "01a28a4d-1fe8-7005-b56d-303838db7f82",
+            "title": "Entrenamiento de fuerza",
+            "text": "Desarrolla fuerza mediante una programación progresiva diseñada para mejorar la técnica, aumentar tu capacidad física y construir una base sólida para tu rendimiento."
+          },
+          {
+            "id": "01a28a4d-1fe8-7006-993a-0a84067b5705",
+            "title": "Entrenamiento híbrido",
+            "text": "Una combinación de fuerza, potencia y acondicionamiento físico diseñada para mejorar tu rendimiento de forma integral."
+          },
+          {
+            "id": "01a28a4d-1fe8-7007-9ecc-949148265bc5",
+            "title": "Desarrollo muscular",
+            "text": "Entrenamientos enfocados en aumentar la masa muscular mediante una planificación estructurada, adaptable a diferentes niveles de experiencia y objetivos."
           }
         ]
       }
