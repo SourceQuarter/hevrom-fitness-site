@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "publishedAt": "2026-12-18T00:15:18.929Z",
+  "sections": [
+    {
+      "id": "hero",
+      "kind": "heading",
+      "title": "Ganá fuerza",
+      "text": "Entrenamiento de fuerza, híbrido y desarrollo muscular."
+    },
+    {
+      "id": "approach",
+      "kind": "featureRows",
+      "title": "Nuestro enfoque de entrenamiento",
+      "format": "rows",
+      "collection": {
+        "id": "approach",
+        "name": "Enfoque de entrenamiento",
+        "entries": [
+          {
+            "id": "strength",
+            "title": "Entrenamiento de fuerza",
+            "text": "Desarrolla fuerza con una programación progresiva que mejora la técnica y construye una base sólida."
+          },
+          {
+            "id": "hybrid",
+            "title": "Entrenamiento híbrido",
+            "text": "Combina fuerza y capacidad cardiovascular en una sola sesión."
+          },
+          {
+            "id": "muscle",
+            "title": "Desarrollo muscular",
+            "text": "Trabajo de volumen y control para ganar masa con una progresión medida."
+          }
+        ]
+      }
+    },
+    {
+      "id": "services",
+      "kind": "serviceCards",
+      "title": "Nuestros servicios",
+      "format": "cards",
+      "collection": {
+        "id": "services",
+        "name": "Servicios",
+        "entries": [
+          {
+            "id": "group-classes",
+            "title": "Clases grupales",
+            "text": "Clases chicas con un coach que revisa tu técnica, ajusta tu carga y conoce tus metas por nombre.",
+            "detailPath": "/servicios/clases-grupales"
+          },
+          {
+            "id": "personal-training",
+            "title": "Entrenamiento personal",
+            "text": "Sesiones uno a uno con un coach, incluidas en el plan.",
+            "detailPath": "/servicios/entrenamiento-personal"
+          },
+          {
+            "id": "hyrox",
+            "title": "Preparación para Hyrox",
+            "text": "Carrera, trineo, wall balls y las estaciones que vas a encontrar el día de la competencia.",
+            "detailPath": "/servicios/preparacion-hyrox"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plans",
+      "kind": "plans",
+      "title": "Planes"
+    },
+    {
+      "id": "schedule",
+      "kind": "schedule",
+      "title": "Horarios"
+    },
+    {
+      "id": "contact",
+      "kind": "contact",
+      "title": "Contacto"
+    }
+  ]
+}
