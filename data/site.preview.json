@@ -1,7 +1,67 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-23T19:11:22.989Z",
+  "publishedAt": "2026-12-23T22:21:32.452Z",
   "sections": [
+    {
+      "id": "01a2a012-23b3-700f-84d9-b4697142f08b",
+      "kind": "serviceCards",
+      "title": "Nuestros servicios",
+      "format": "cards",
+      "collection": {
+        "id": "01a2a00f-50b7-7044-b695-d0c0dbe93211",
+        "name": "Servicios",
+        "entries": [
+          {
+            "id": "01a2a00f-db0e-7034-bfaf-7cd98a7d26ac",
+            "title": "Clases grupales",
+            "text": "Clases chicas con un coach que revisa tu técnica, ajusta tu carga y conoce tus metas por nombre.",
+            "image": "assets/media/01a2a00d-5957-7054-8864-2b752dd6c5c6.jpg"
+          },
+          {
+            "id": "01a2a010-4bd8-7053-b492-bbbb0d633b65",
+            "title": "Entrenamiento personal",
+            "text": "Sesiones uno a uno con un coach, incluidas en el plan.",
+            "image": "assets/media/01a2a00d-f51a-702a-b90c-a993793ee3d2.jpg"
+          },
+          {
+            "id": "01a2a010-b960-701b-86b4-9d356267943b",
+            "title": "Preparación para Hyrox",
+            "text": "Sesiones para atletas de Hyrox: carrera, trineo, wall balls y las estaciones que vas a encontrar el día de la competencia.",
+            "image": "assets/media/01a2a00e-9510-704a-bd73-9a7059fc0429.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "id": "01a2a016-dba8-7045-9139-be8525b426c7",
+      "kind": "featureRows",
+      "title": "Nuestro enfoque de entrenamiento",
+      "format": "text",
+      "collection": {
+        "id": "01a2a015-3a47-702a-8e5d-18f12ec157f9",
+        "name": "Enfoque",
+        "entries": [
+          {
+            "id": "01a2a015-a243-705a-b59c-9ffb2e20f01e",
+            "title": "Entrenamiento de fuerza",
+            "text": "Desarrolla fuerza mediante una programación progresiva diseñada para mejorar la técnica, aumentar tu capacidad física y construir una base sólida para tu rendimiento.",
+            "image": "assets/media/01a2a013-c156-7075-aeec-b3662cb97e56.png"
+          },
+          {
+            "id": "01a2a016-0645-701d-a97f-1234d1e87133",
+            "title": "Entrenamiento híbrido",
+            "text": "Una combinación de fuerza, potencia y acondicionamiento físico diseñada para mejorar tu rendimiento de forma integral.",
+            "image": "assets/media/01a2a014-5073-7014-a418-384cb4e38640.png"
+          },
+          {
+            "id": "01a2a016-6f53-7076-93af-1fc363f3d352",
+            "title": "Desarrollo muscular",
+            "text": "Entrenamientos enfocados en aumentar la masa muscular mediante una planificación estructurada, adaptable a diferentes niveles de experiencia y objetivos.",
+            "image": "assets/media/01a2a014-df23-706f-8bc7-250c52eb1f58.png"
+          }
+        ]
+      }
+    },
     {
       "id": "01a2a008-dd06-7014-8546-282fc7aa7cfe",
       "kind": "plans",
@@ -331,67 +391,8 @@
         "url": "assets/media/01a2a00c-6a60-7000-aa23-bfc73bda578a.mp4",
         "kind": "video"
       }
-    },
-    {
-      "id": "01a2a012-23b3-700f-84d9-b4697142f08b",
-      "kind": "serviceCards",
-      "title": "Nuestros servicios",
-      "format": "cards",
-      "collection": {
-        "id": "01a2a00f-50b7-7044-b695-d0c0dbe93211",
-        "name": "Servicios",
-        "entries": [
-          {
-            "id": "01a2a00f-db0e-7034-bfaf-7cd98a7d26ac",
-            "title": "Clases grupales",
-            "text": "Clases chicas con un coach que revisa tu técnica, ajusta tu carga y conoce tus metas por nombre.",
-            "image": "assets/media/01a2a00d-5957-7054-8864-2b752dd6c5c6.jpg"
-          },
-          {
-            "id": "01a2a010-4bd8-7053-b492-bbbb0d633b65",
-            "title": "Entrenamiento personal",
-            "text": "Sesiones uno a uno con un coach, incluidas en el plan.",
-            "image": "assets/media/01a2a00d-f51a-702a-b90c-a993793ee3d2.jpg"
-          },
-          {
-            "id": "01a2a010-b960-701b-86b4-9d356267943b",
-            "title": "Preparación para Hyrox",
-            "text": "Sesiones para atletas de Hyrox: carrera, trineo, wall balls y las estaciones que vas a encontrar el día de la competencia.",
-            "image": "assets/media/01a2a00e-9510-704a-bd73-9a7059fc0429.jpg"
-          }
-        ]
-      }
-    },
-    {
-      "id": "01a2a016-dba8-7045-9139-be8525b426c7",
-      "kind": "featureRows",
-      "title": "Nuestro enfoque de entrenamiento",
-      "format": "text",
-      "collection": {
-        "id": "01a2a015-3a47-702a-8e5d-18f12ec157f9",
-        "name": "Enfoque",
-        "entries": [
-          {
-            "id": "01a2a015-a243-705a-b59c-9ffb2e20f01e",
-            "title": "Entrenamiento de fuerza",
-            "text": "Desarrolla fuerza mediante una programación progresiva diseñada para mejorar la técnica, aumentar tu capacidad física y construir una base sólida para tu rendimiento.",
-            "image": "assets/media/01a2a013-c156-7075-aeec-b3662cb97e56.png"
-          },
-          {
-            "id": "01a2a016-0645-701d-a97f-1234d1e87133",
-            "title": "Entrenamiento híbrido",
-            "text": "Una combinación de fuerza, potencia y acondicionamiento físico diseñada para mejorar tu rendimiento de forma integral.",
-            "image": "assets/media/01a2a014-5073-7014-a418-384cb4e38640.png"
-          },
-          {
-            "id": "01a2a016-6f53-7076-93af-1fc363f3d352",
-            "title": "Desarrollo muscular",
-            "text": "Entrenamientos enfocados en aumentar la masa muscular mediante una planificación estructurada, adaptable a diferentes niveles de experiencia y objetivos.",
-            "image": "assets/media/01a2a014-df23-706f-8bc7-250c52eb1f58.png"
-          }
-        ]
-      }
     }
   ],
-  "pages": []
+  "pages": [],
+  "contentPages": []
 }
