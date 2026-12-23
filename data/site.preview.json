@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "publishedAt": "2026-12-23T00:03:43.884Z",
+  "sections": [
+    {
+      "id": "01a2a008-dd06-7014-8546-282fc7aa7cfe",
+      "kind": "plans",
+      "title": "Planes",
+      "plans": []
+    },
+    {
+      "id": "01a2a008-dd06-7015-b583-f17289552737",
+      "kind": "schedule",
+      "title": "Horarios",
+      "schedule": [
+        {
+          "id": "01a26b74-e40b-7024-a307-ad3884ceef08",
+          "weekday": 1,
+          "start": "05:00",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a26b8d-86f1-7069-b954-9b8e36cce26c",
+          "weekday": 1,
+          "start": "06:10",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a26b81-0b63-7022-a510-f95eccb2e0b6",
+          "weekday": 1,
+          "start": "07:30",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a26b81-36c8-7031-956e-379cbba85299",
+          "weekday": 1,
+          "start": "08:40",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a26b83-b48a-7013-b112-92ecc5f867c4",
+          "weekday": 1,
+          "start": "16:50",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a26b84-26ac-7003-b2ea-12916276e86b",
+          "weekday": 1,
+          "start": "18:00",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a26b84-b6d3-705e-8e55-e2cd3f8eb416",
+          "weekday": 1,
+          "start": "19:10",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27707-18ad-7053-bd9e-e7c943cf2e13",
+          "weekday": 2,
+          "start": "05:00",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27707-41df-707f-b7cc-d78ebe99bc9f",
+          "weekday": 2,
+          "start": "06:10",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27707-709b-7034-a7d1-7127af7931d7",
+          "weekday": 2,
+          "start": "07:30",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27707-dced-7016-b3d3-d726fdff05da",
+          "weekday": 2,
+          "start": "08:40",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27708-009a-7074-be78-3c911b2b0369",
+          "weekday": 2,
+          "start": "16:50",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27708-2191-7025-b0e8-266c68194f43",
+          "weekday": 2,
+          "start": "18:00",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27708-45ed-707b-b593-9e8791161b74",
+          "weekday": 2,
+          "start": "19:10",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27708-7236-700d-8766-c777df5f5b37",
+          "weekday": 3,
+          "start": "05:00",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27708-8351-7007-b88c-51ffc59fcbcd",
+          "weekday": 3,
+          "start": "06:10",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27708-948b-7040-83b2-8a8b00a01721",
+          "weekday": 3,
+          "start": "07:30",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27708-c86d-7008-9c92-1fe34f10ec88",
+          "weekday": 3,
+          "start": "08:40",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27708-d917-701e-af92-227feffe4760",
+          "weekday": 3,
+          "start": "16:50",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27708-ea3e-700f-b5c3-bd8b5a9f7eee",
+          "weekday": 3,
+          "start": "18:00",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27708-fb5c-7025-93c0-1a8ef4ee1138",
+          "weekday": 3,
+          "start": "19:10",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27709-43b3-7000-ab71-6c50aade7495",
+          "weekday": 4,
+          "start": "05:00",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27709-54af-7008-9c6b-d1b81ed68ca1",
+          "weekday": 4,
+          "start": "06:10",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27709-65fb-706d-ae4e-2394791ceecf",
+          "weekday": 4,
+          "start": "07:30",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27709-7701-703f-90e3-a0db4a70c76b",
+          "weekday": 4,
+          "start": "08:40",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27709-882b-7019-a70a-ca498055e3d2",
+          "weekday": 4,
+          "start": "16:50",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27709-99b8-7055-b73f-76758423a44b",
+          "weekday": 4,
+          "start": "18:00",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27709-aa77-7052-aba9-f0554b401bac",
+          "weekday": 4,
+          "start": "19:10",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27709-eba9-706b-b1a2-c808cd1dd12f",
+          "weekday": 5,
+          "start": "05:00",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a27709-fc6a-7068-9119-20238f3cd256",
+          "weekday": 5,
+          "start": "06:10",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a2770a-0d70-7054-9b9f-b954d2588102",
+          "weekday": 5,
+          "start": "07:30",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a2770a-1e90-7072-a811-3f99bdc405d7",
+          "weekday": 5,
+          "start": "08:40",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a2770a-2fd0-705d-8573-12d88f220778",
+          "weekday": 5,
+          "start": "15:40",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        },
+        {
+          "id": "01a2770a-4111-701b-8896-3c0e78e6c31f",
+          "weekday": 5,
+          "start": "16:50",
+          "className": "Fuerza",
+          "durationMin": 60,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "id": "01a2a008-dd06-7016-8feb-9dc1535b9c8d",
+      "kind": "contact",
+      "title": "Contacto",
+      "contact": {}
+    },
+    {
+      "id": "01a2a011-2c1e-7035-a9fa-cb3ee3c3d00d",
+      "kind": "heading",
+      "title": "Ganá fuerza sin excusas",
+      "text": "Fuerza híbrida, grupos pequeños y preparación para Hyrox, con coaches que te acompañan en cada sesión.",
+      "background": {
+        "url": "assets/media/01a2a00c-6a60-7000-aa23-bfc73bda578a.mp4",
+        "kind": "video"
+      }
+    },
+    {
+      "id": "01a2a012-23b3-700f-84d9-b4697142f08b",
+      "kind": "serviceCards",
+      "title": "Nuestros servicios",
+      "format": "cards",
+      "collection": {
+        "id": "01a2a00f-50b7-7044-b695-d0c0dbe93211",
+        "name": "Servicios",
+        "entries": [
+          {
+            "id": "01a2a00f-db0e-7034-bfaf-7cd98a7d26ac",
+            "title": "Clases grupales",
+            "text": "Clases chicas con un coach que revisa tu técnica, ajusta tu carga y conoce tus metas por nombre.",
+            "image": "assets/media/01a2a00d-5957-7054-8864-2b752dd6c5c6.jpg"
+          },
+          {
+            "id": "01a2a010-4bd8-7053-b492-bbbb0d633b65",
+            "title": "Entrenamiento personal",
+            "text": "Sesiones uno a uno con un coach, incluidas en el plan.",
+            "image": "assets/media/01a2a00d-f51a-702a-b90c-a993793ee3d2.jpg"
+          },
+          {
+            "id": "01a2a010-b960-701b-86b4-9d356267943b",
+            "title": "Preparación para Hyrox",
+            "text": "Sesiones para atletas de Hyrox: carrera, trineo, wall balls y las estaciones que vas a encontrar el día de la competencia.",
+            "image": "assets/media/01a2a00e-9510-704a-bd73-9a7059fc0429.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "id": "01a2a016-dba8-7045-9139-be8525b426c7",
+      "kind": "featureRows",
+      "title": "Nuestro enfoque de entrenamiento",
+      "format": "rows",
+      "collection": {
+        "id": "01a2a015-3a47-702a-8e5d-18f12ec157f9",
+        "name": "Enfoque",
+        "entries": [
+          {
+            "id": "01a2a015-a243-705a-b59c-9ffb2e20f01e",
+            "title": "Entrenamiento de fuerza",
+            "text": "Desarrolla fuerza mediante una programación progresiva diseñada para mejorar la técnica, aumentar tu capacidad física y construir una base sólida para tu rendimiento.",
+            "image": "assets/media/01a2a013-c156-7075-aeec-b3662cb97e56.png"
+          },
+          {
+            "id": "01a2a016-0645-701d-a97f-1234d1e87133",
+            "title": "Entrenamiento híbrido",
+            "text": "Una combinación de fuerza, potencia y acondicionamiento físico diseñada para mejorar tu rendimiento de forma integral.",
+            "image": "assets/media/01a2a014-5073-7014-a418-384cb4e38640.png"
+          },
+          {
+            "id": "01a2a016-6f53-7076-93af-1fc363f3d352",
+            "title": "Desarrollo muscular",
+            "text": "Entrenamientos enfocados en aumentar la masa muscular mediante una planificación estructurada, adaptable a diferentes niveles de experiencia y objetivos.",
+            "image": "assets/media/01a2a014-df23-706f-8bc7-250c52eb1f58.png"
+          }
+        ]
+      }
+    },
+    {
+      "id": "01a2a01b-5483-7059-9e6c-55d731be7b7a",
+      "kind": "featureRows",
+      "title": "Coach",
+      "format": "rows",
+      "collection": {
+        "id": "01a2a01a-7be3-702e-ac66-fef507b414bf",
+        "name": "Coaches",
+        "entries": [
+          {
+            "id": "01a2a01a-e5d0-707e-96b2-0066b046967b",
+            "title": "Isael Murillo",
+            "text": "Dueño de Hevrom Fitness Studio. Entrena con fuerza, formato híbrido y acondicionamiento físico, siempre con acompañamiento profesional.",
+            "image": "assets/media/01a2a01a-2f49-7074-b8dc-2ee9ee3b1640.jpg"
+          }
+        ]
+      }
+    }
+  ],
+  "pages": []
+}
