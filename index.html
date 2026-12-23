@@ -259,6 +259,24 @@
       .then(function (r) { return r.json(); })
       .then(function (d) {
         var sections = d.sections || [];
+        // Place the sections the data fills in the order of the Sitio web blocks, just before Únete.
+        // Static sections (Únete, Coach, Contacto, footer) keep their place.
+        (function () {
+          var byKind = { serviceCards: 'servicios', plans: 'planes', schedule: 'horarios' };
+          var order = [];
+          var seenApproach = false;
+          sections.forEach(function (x) {
+            var id = byKind[x.kind];
+            if (x.kind === 'featureRows' && !seenApproach) { seenApproach = true; id = 'enfoque'; }
+            if (id && order.indexOf(id) < 0) order.push(id);
+          });
+          ['servicios', 'enfoque', 'planes', 'horarios'].forEach(function (id) { if (order.indexOf(id) < 0) order.push(id); });
+          var before = document.getElementById('unete');
+          order.forEach(function (id) {
+            var sec = document.getElementById(id);
+            if (sec) sec.parentNode.insertBefore(sec, before);
+          });
+        })();
         var services = sections.find(function (x) { return x.kind === 'serviceCards'; });
         var approach = sections.find(function (x) { return x.kind === 'featureRows'; });
         if (services && services.collection) {
