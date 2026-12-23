@@ -117,6 +117,69 @@
   .login-li { display:none; }
   @media (max-width:700px) { .login-btn { display:none; } .login-li { display:block; } .login-li a { color:var(--g); } }
 </style>
+<!-- prerender:jsonld-start -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Hevrom Fitness Studio",
+  "url": "https://sourcequarter.github.io/hevrom-fitness-site/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Plaza Montenegro (100 m oeste del Estadio Alejandro Morera Soto)",
+    "addressLocality": "Alajuela",
+    "addressCountry": "CR"
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Planes",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "name": "1 vez por semana",
+        "priceCurrency": "CRC",
+        "price": "24990"
+      },
+      {
+        "@type": "Offer",
+        "name": "2 veces por semana",
+        "priceCurrency": "CRC",
+        "price": "34990"
+      },
+      {
+        "@type": "Offer",
+        "name": "3 veces por semana",
+        "priceCurrency": "CRC",
+        "price": "38990"
+      },
+      {
+        "@type": "Offer",
+        "name": "Ilimitado",
+        "priceCurrency": "CRC",
+        "price": "42990"
+      }
+    ]
+  },
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "name": "Clases grupales",
+      "description": "Clases chicas con un coach que revisa tu técnica, ajusta tu carga y conoce tus metas por nombre."
+    },
+    {
+      "@type": "Offer",
+      "name": "Entrenamiento personal",
+      "description": "Sesiones uno a uno con un coach, incluidas en el plan."
+    },
+    {
+      "@type": "Offer",
+      "name": "Preparación para Hyrox",
+      "description": "Sesiones para atletas de Hyrox: carrera, trineo, wall balls y las estaciones que vas a encontrar el día de la competencia."
+    }
+  ]
+}
+</script>
+<!-- prerender:jsonld-end -->
 </head>
 <body>
 
@@ -146,27 +209,91 @@
   </div>
 </div>
 
-<section id="servicios">
-  <h2 class="display" id="servicios-titulo"></h2>
-  <div id="servicios-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px"></div>
-</section>
-
-<section id="enfoque">
-  <h2 class="display" id="enfoque-titulo"></h2>
-  <div id="enfoque-filas"></div>
-</section>
-
+<!-- prerender:start -->
 <section id="planes">
-  <h2 class="display" id="planes-titulo"></h2>
-  <div class="plans" id="planes-lista"></div>
+  <h2 class="display" id="planes-titulo">Planes</h2>
+  <div class="plans" id="planes-lista">
+    <div class="plan">
+      <h3>1 vez por semana </h3>
+      <div class="price">₡24 990<small> /mes</small></div>
+    </div>
+    <div class="plan">
+      <h3>2 veces por semana</h3>
+      <div class="price">₡34 990<small> /mes</small></div>
+    </div>
+    <div class="plan">
+      <h3>3 veces por semana</h3>
+      <div class="price">₡38 990<small> /mes</small></div>
+    </div>
+    <div class="plan">
+      <h3>Ilimitado</h3>
+      <div class="price">₡42 990<small> /mes</small></div>
+    </div>
+  </div>
   <p style="color:var(--text-3);font-size:15px;margin:28px 0 0">Matrícula: ₡15.000 (100% gratis en noviembre, diciembre y enero). Tu primera clase de prueba es gratis.</p>
 </section>
 
 <section id="horarios">
-  <h2 class="display" id="horarios-titulo"></h2>
+  <h2 class="display" id="horarios-titulo">Horarios</h2>
   <p style="color:var(--text-3);font-size:15px;margin:-16px 0 24px">Clases grupales de 60 minutos. El estudio permanece cerrado fuera de los horarios de clase.</p>
-  <div style="overflow-x:auto"><table id="horarios-tabla"></table></div>
+  <div style="overflow-x:auto"><table id="horarios-tabla">
+    <tr><th>Horario</th><th><span class="d-long">Lunes</span><span class="d-short">Lun</span></th><th><span class="d-long">Martes</span><span class="d-short">Mar</span></th><th><span class="d-long">Miércoles</span><span class="d-short">Mié</span></th><th><span class="d-long">Jueves</span><span class="d-short">Jue</span></th><th><span class="d-long">Viernes</span><span class="d-short">Vie</span></th></tr>
+    <tr><td>5:00 am a 6:00 am</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+    <tr><td>6:10 am a 7:10 am</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+    <tr><td>7:30 am a 8:30 am</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+    <tr><td>8:40 am a 9:40 am</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+    <tr><td>3:40 pm a 4:40 pm</td><td>No hay clase</td><td>No hay clase</td><td>No hay clase</td><td>No hay clase</td><td>✓</td></tr>
+    <tr><td>4:50 pm a 5:50 pm</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+    <tr><td>6:00 pm a 7:00 pm</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>No hay clase</td></tr>
+    <tr><td>7:10 pm a 8:10 pm</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>No hay clase</td></tr>
+  </table></div>
 </section>
+
+<section id="servicios">
+  <h2 class="display" id="servicios-titulo">Nuestros servicios</h2>
+  <div id="servicios-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px">
+    <a href="servicios/clases-grupales/" class="cell" style="display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;padding:28px;text-decoration:none;color:var(--w);border:2px solid var(--line);background-size:cover;background-position:center;background-image:linear-gradient(var(--overlay),var(--overlay-strong)),url('assets/media/01a2a00d-5957-7054-8864-2b752dd6c5c6.jpg');">
+      <h3 class="display" style="color:var(--g);font-size:22px;font-weight:400;margin:0 0 10px">Clases grupales</h3>
+      <p style="margin:0;color:var(--text-2);font-size:15px;line-height:1.5">Clases chicas con un coach que revisa tu técnica, ajusta tu carga y conoce tus metas por nombre.</p>
+      <span style="margin-top:16px;color:var(--g);font-family:'Bungee',sans-serif;font-size:13px">Ver detalles →</span>
+    </a>
+    <a href="servicios/entrenamiento-personal/" class="cell" style="display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;padding:28px;text-decoration:none;color:var(--w);border:2px solid var(--line);background-size:cover;background-position:center;background-image:linear-gradient(var(--overlay),var(--overlay-strong)),url('assets/media/01a2a00d-f51a-702a-b90c-a993793ee3d2.jpg');">
+      <h3 class="display" style="color:var(--g);font-size:22px;font-weight:400;margin:0 0 10px">Entrenamiento personal</h3>
+      <p style="margin:0;color:var(--text-2);font-size:15px;line-height:1.5">Sesiones uno a uno con un coach, incluidas en el plan.</p>
+      <span style="margin-top:16px;color:var(--g);font-family:'Bungee',sans-serif;font-size:13px">Ver detalles →</span>
+    </a>
+    <a href="servicios/preparacion-para-hyrox/" class="cell" style="display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;padding:28px;text-decoration:none;color:var(--w);border:2px solid var(--line);background-size:cover;background-position:center;background-image:linear-gradient(var(--overlay),var(--overlay-strong)),url('assets/media/01a2a00e-9510-704a-bd73-9a7059fc0429.jpg');">
+      <h3 class="display" style="color:var(--g);font-size:22px;font-weight:400;margin:0 0 10px">Preparación para Hyrox</h3>
+      <p style="margin:0;color:var(--text-2);font-size:15px;line-height:1.5">Sesiones para atletas de Hyrox: carrera, trineo, wall balls y las estaciones que vas a encontrar el día de la competencia.</p>
+      <span style="margin-top:16px;color:var(--g);font-family:'Bungee',sans-serif;font-size:13px">Ver detalles →</span>
+    </a>
+  </div>
+</section>
+
+<section id="enfoque">
+  <h2 class="display" id="enfoque-titulo">Nuestro enfoque de entrenamiento</h2>
+  <div id="enfoque-filas">
+    <div class="enfoque" style="grid-template-columns:1fr">
+      <div>
+        <h3 class="display" style="font-size:22px;font-weight:400;color:var(--g);margin:0 0 12px">Entrenamiento de fuerza</h3>
+        <p style="color:var(--text-2);font-size:17px;line-height:1.6;margin:0">Desarrolla fuerza mediante una programación progresiva diseñada para mejorar la técnica, aumentar tu capacidad física y construir una base sólida para tu rendimiento.</p>
+      </div>
+    </div>
+    <div class="enfoque" style="grid-template-columns:1fr">
+      <div>
+        <h3 class="display" style="font-size:22px;font-weight:400;color:var(--g);margin:0 0 12px">Entrenamiento híbrido</h3>
+        <p style="color:var(--text-2);font-size:17px;line-height:1.6;margin:0">Una combinación de fuerza, potencia y acondicionamiento físico diseñada para mejorar tu rendimiento de forma integral.</p>
+      </div>
+    </div>
+    <div class="enfoque" style="grid-template-columns:1fr">
+      <div>
+        <h3 class="display" style="font-size:22px;font-weight:400;color:var(--g);margin:0 0 12px">Desarrollo muscular</h3>
+        <p style="color:var(--text-2);font-size:17px;line-height:1.6;margin:0">Entrenamientos enfocados en aumentar la masa muscular mediante una planificación estructurada, adaptable a diferentes niveles de experiencia y objetivos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- prerender:end -->
 
 <section id="unete">
   <h2 class="display">Únete a Hevrom</h2>
@@ -238,130 +365,6 @@
     nav.classList.remove('open');
     document.querySelector('.menu-btn').setAttribute('aria-expanded', 'false');
   });
-</script>
-<script>
-  // The services and the training approach come from the Sitio web data the app publishes (data/site.json).
-  (function () {
-    function el(tag, attrs, text) {
-      var n = document.createElement(tag);
-      Object.keys(attrs || {}).forEach(function (k) { n.setAttribute(k, attrs[k]); });
-      if (text != null) n.textContent = text;
-      return n;
-    }
-    function slug(s) {
-      return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-    }
-    function addMinutes(hhmm, min) {
-      var t = parseInt(hhmm.slice(0, 2), 10) * 60 + parseInt(hhmm.slice(3, 5), 10) + min;
-      return String(Math.floor(t / 60) % 24).padStart(2, '0') + ':' + String(t % 60).padStart(2, '0');
-    }
-    fetch('data/site.json', { cache: 'no-store' })
-      .then(function (r) { return r.json(); })
-      .then(function (d) {
-        var sections = d.sections || [];
-        // Place the sections the data fills in the order of the Sitio web blocks, just before Únete.
-        // Static sections (Únete, Coach, Contacto, footer) keep their place.
-        (function () {
-          var byKind = { serviceCards: 'servicios', plans: 'planes', schedule: 'horarios' };
-          var order = [];
-          var seenApproach = false;
-          sections.forEach(function (x) {
-            var id = byKind[x.kind];
-            if (x.kind === 'featureRows' && !seenApproach) { seenApproach = true; id = 'enfoque'; }
-            if (id && order.indexOf(id) < 0) order.push(id);
-          });
-          ['servicios', 'enfoque', 'planes', 'horarios'].forEach(function (id) { if (order.indexOf(id) < 0) order.push(id); });
-          var before = document.getElementById('unete');
-          order.forEach(function (id) {
-            var sec = document.getElementById(id);
-            if (sec) sec.parentNode.insertBefore(sec, before);
-          });
-        })();
-        var services = sections.find(function (x) { return x.kind === 'serviceCards'; });
-        var approach = sections.find(function (x) { return x.kind === 'featureRows'; });
-        if (services && services.collection) {
-          document.getElementById('servicios-titulo').textContent = services.title;
-          var grid = document.getElementById('servicios-grid');
-          services.collection.entries.forEach(function (e) {
-            var card = el('a', {
-              href: 'servicios/' + slug(e.title) + '/',
-              class: 'cell',
-              style: 'display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;padding:28px;text-decoration:none;color:var(--w);border:2px solid var(--line);background-size:cover;background-position:center;background-image:linear-gradient(var(--overlay),var(--overlay-strong)),url(\'' + e.image + '\');'
-            });
-            card.appendChild(el('h3', { class: 'display', style: 'color:var(--g);font-size:22px;font-weight:400;margin:0 0 10px' }, e.title));
-            card.appendChild(el('p', { style: 'margin:0;color:var(--text-2);font-size:15px;line-height:1.5' }, e.text || ''));
-            card.appendChild(el('span', { style: "margin-top:16px;color:var(--g);font-family:'Bungee',sans-serif;font-size:13px" }, 'Ver detalles \u2192'));
-            grid.appendChild(card);
-          });
-        }
-
-        var plans = sections.find(function (x) { return x.kind === 'plans'; });
-        if (plans) {
-          document.getElementById('planes-titulo').textContent = plans.title;
-          var lista = document.getElementById('planes-lista');
-          (plans.plans || []).forEach(function (p) {
-            var card = el('div', { class: 'plan' });
-            card.appendChild(el('h3', {}, p.name));
-            var precio = el('div', { class: 'price' }, p.price);
-            precio.appendChild(el('small', {}, ' ' + p.length));
-            card.appendChild(precio);
-            lista.appendChild(card);
-          });
-        }
-        var schedule = sections.find(function (x) { return x.kind === 'schedule'; });
-        if (schedule) {
-          document.getElementById('horarios-titulo').textContent = schedule.title;
-          var tabla = document.getElementById('horarios-tabla');
-          var dias = [null, ['Lunes', 'Lun'], ['Martes', 'Mar'], ['Miércoles', 'Mié'], ['Jueves', 'Jue'], ['Viernes', 'Vie'], ['Sábado', 'Sáb'], ['Domingo', 'Dom']];
-          var hora = function (hhmm) {
-            var h = parseInt(hhmm.slice(0, 2), 10);
-            return (h % 12 || 12) + ':' + hhmm.slice(3, 5) + ' ' + (h < 12 ? 'am' : 'pm');
-          };
-          var slots = schedule.schedule || [];
-          var starts = [];
-          slots.forEach(function (x) { if (starts.indexOf(x.start) < 0) starts.push(x.start); });
-          starts.sort();
-          var usados = [];
-          slots.forEach(function (x) { var d = x.weekday === 0 ? 7 : x.weekday; if (usados.indexOf(d) < 0) usados.push(d); });
-          usados.sort(function (a, b) { return a - b; });
-          var head = el('tr');
-          head.appendChild(el('th', {}, 'Horario'));
-          usados.forEach(function (d) {
-            var th = el('th');
-            th.appendChild(el('span', { class: 'd-long' }, dias[d][0]));
-            th.appendChild(el('span', { class: 'd-short' }, dias[d][1]));
-            head.appendChild(th);
-          });
-          tabla.appendChild(head);
-          starts.forEach(function (inicio) {
-            var fila = el('tr');
-            var ref = slots.find(function (x) { return x.start === inicio; });
-            var fin = ref ? addMinutes(inicio, ref.durationMin) : inicio;
-            fila.appendChild(el('td', {}, hora(inicio) + ' a ' + hora(fin)));
-            usados.forEach(function (d) {
-              var hay = slots.some(function (x) { return x.start === inicio && (x.weekday === 0 ? 7 : x.weekday) === d; });
-              fila.appendChild(el('td', {}, hay ? '\u2713' : 'No hay clase'));
-            });
-            tabla.appendChild(fila);
-          });
-        }
-        if (approach && approach.collection) {
-          document.getElementById('enfoque-titulo').textContent = approach.title;
-          var rows = document.getElementById('enfoque-filas');
-          approach.collection.entries.forEach(function (e) {
-            var row = el('div', { class: 'enfoque' });
-            if (approach.format === 'text') row.style.gridTemplateColumns = '1fr';
-            else row.appendChild(el('img', { class: 'enfoque-img', src: e.image, alt: e.title }));
-            var body = el('div');
-            body.appendChild(el('h3', { class: 'display', style: 'font-size:22px;font-weight:400;color:var(--g);margin:0 0 12px' }, e.title));
-            body.appendChild(el('p', { style: 'color:var(--text-2);font-size:17px;line-height:1.6;margin:0' }, e.text || ''));
-            row.appendChild(body);
-            rows.appendChild(row);
-          });
-        }
-      })
-      .catch(function () {});
-  })();
 </script>
 </body>
 </html>
