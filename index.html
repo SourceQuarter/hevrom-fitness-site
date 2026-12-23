@@ -332,7 +332,8 @@
           var rows = document.getElementById('enfoque-filas');
           approach.collection.entries.forEach(function (e) {
             var row = el('div', { class: 'enfoque' });
-            if (approach.format !== 'text') row.appendChild(el('img', { class: 'enfoque-img', src: e.image, alt: e.title }));
+            if (approach.format === 'text') row.style.gridTemplateColumns = '1fr';
+            else row.appendChild(el('img', { class: 'enfoque-img', src: e.image, alt: e.title }));
             var body = el('div');
             body.appendChild(el('h3', { class: 'display', style: 'font-size:22px;font-weight:400;color:var(--g);margin:0 0 12px' }, e.title));
             body.appendChild(el('p', { style: 'color:var(--text-2);font-size:17px;line-height:1.6;margin:0' }, e.text || ''));
