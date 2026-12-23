@@ -1,0 +1,12 @@
+<section id="enfoque">
+  <h2 class="display" id="enfoque-titulo">{{title}}</h2>
+  <div id="enfoque-filas">
+{{#entries}}    <div class="enfoque"{{#textOnly}} style="grid-template-columns:1fr"{{/textOnly}}>
+{{^textOnly}}      <img class="enfoque-img" src="{{image}}" alt="{{title}}">
+{{/textOnly}}      <div>
+        <h3 class="display" style="font-size:22px;font-weight:400;color:var(--g);margin:0 0 12px">{{title}}</h3>
+        <p style="color:var(--text-2);font-size:17px;line-height:1.6;margin:0">{{text}}</p>
+      </div>
+    </div>
+{{/entries}}  </div>
+</section>

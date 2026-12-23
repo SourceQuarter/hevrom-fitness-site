@@ -1,0 +1,8 @@
+<section id="horarios">
+  <h2 class="display" id="horarios-titulo">{{title}}</h2>
+  <p style="color:var(--text-3);font-size:15px;margin:-16px 0 24px">Clases grupales de 60 minutos. El estudio permanece cerrado fuera de los horarios de clase.</p>
+  <div style="overflow-x:auto"><table id="horarios-tabla">
+    <tr><th>{{time}}</th>{{#days}}<th><span class="d-long">{{long}}</span><span class="d-short">{{short}}</span></th>{{/days}}</tr>
+{{#rows}}    <tr><td>{{label}}</td>{{#cells}}<td>{{text}}</td>{{/cells}}</tr>
+{{/rows}}  </table></div>
+</section>

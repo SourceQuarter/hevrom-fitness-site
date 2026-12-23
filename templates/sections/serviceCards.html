@@ -1,0 +1,10 @@
+<section id="servicios">
+  <h2 class="display" id="servicios-titulo">{{title}}</h2>
+  <div id="servicios-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px">
+{{#entries}}    <a href="servicios/{{slug}}/" class="cell" style="display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;padding:28px;text-decoration:none;color:var(--w);border:2px solid var(--line);background-size:cover;background-position:center;background-image:linear-gradient(var(--overlay),var(--overlay-strong)),url('{{image}}');">
+      <h3 class="display" style="color:var(--g);font-size:22px;font-weight:400;margin:0 0 10px">{{title}}</h3>
+      <p style="margin:0;color:var(--text-2);font-size:15px;line-height:1.5">{{text}}</p>
+      <span style="margin-top:16px;color:var(--g);font-family:'Bungee',sans-serif;font-size:13px">Ver detalles →</span>
+    </a>
+{{/entries}}  </div>
+</section>
