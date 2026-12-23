@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-23T17:21:18.143Z",
+  "publishedAt": "2026-12-23T17:23:30.620Z",
   "sections": [
     {
       "id": "01a2a008-dd06-7014-8546-282fc7aa7cfe",
@@ -366,7 +366,7 @@
       "id": "01a2a016-dba8-7045-9139-be8525b426c7",
       "kind": "featureRows",
       "title": "Nuestro enfoque de entrenamiento",
-      "format": "rows",
+      "format": "text",
       "collection": {
         "id": "01a2a015-3a47-702a-8e5d-18f12ec157f9",
         "name": "Enfoque",
