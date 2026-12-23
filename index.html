@@ -147,28 +147,13 @@
 </div>
 
 <section id="servicios">
-  <h2 class="display">Nuestros servicios</h2>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px">
-    <a href="servicios/clases-grupales/" class="cell" style="display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;padding:28px;text-decoration:none;color:var(--w);border:2px solid var(--line);background-size:cover;background-position:center;background-image:linear-gradient(var(--overlay),var(--overlay-strong)),url('assets/clases-kettlebell-clean.jpg');"><h3 class="display" style="color:var(--g);font-size:22px;font-weight:400;margin:0 0 10px">Clases grupales</h3><p style="margin:0;color:var(--text-2);font-size:15px;line-height:1.5">Clases chicas con un coach que revisa tu técnica, ajusta tu carga y conoce tus metas por nombre.</p><span style="margin-top:16px;color:var(--g);font-family:'Bungee',sans-serif;font-size:13px">Ver detalles &rarr;</span></a>
-    <a href="servicios/entrenamiento-personal/" class="cell" style="display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;padding:28px;text-decoration:none;color:var(--w);border:2px solid var(--line);background-size:cover;background-position:center;background-image:linear-gradient(var(--overlay),var(--overlay-strong)),url('assets/servicio-entrenamiento-personal.jpg');"><h3 class="display" style="color:var(--g);font-size:22px;font-weight:400;margin:0 0 10px">Entrenamiento personal</h3><p style="margin:0;color:var(--text-2);font-size:15px;line-height:1.5">Sesiones uno a uno con un coach, incluidas en el [PLAN].</p><span style="margin-top:16px;color:var(--g);font-family:'Bungee',sans-serif;font-size:13px">Ver detalles &rarr;</span></a>
-    <a href="servicios/preparacion-hyrox/" class="cell" style="display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;padding:28px;text-decoration:none;color:var(--w);border:2px solid var(--line);background-size:cover;background-position:center;background-image:linear-gradient(var(--overlay),var(--overlay-strong)),url('assets/servicio-hyrox.jpg');"><h3 class="display" style="color:var(--g);font-size:22px;font-weight:400;margin:0 0 10px">Preparación para Hyrox</h3><p style="margin:0;color:var(--text-2);font-size:15px;line-height:1.5">Sesiones para atletas de Hyrox: carrera, trineo, wall balls y las estaciones que vas a encontrar el día de la competencia.</p><span style="margin-top:16px;color:var(--g);font-family:'Bungee',sans-serif;font-size:13px">Ver detalles &rarr;</span></a>
-  </div>
+  <h2 class="display" id="servicios-titulo"></h2>
+  <div id="servicios-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px"></div>
 </section>
 
 <section id="enfoque">
-  <h2 class="display">Nuestro enfoque de entrenamiento</h2>
-  <div class="enfoque">
-    <img class="enfoque-img" src="assets/enfoque-fuerza-2.png" alt="Entrenamiento de fuerza con barra en el studio">
-    <div><h3 class="display" style="font-size:22px;font-weight:400;color:var(--g);margin:0 0 12px">🏋️ Entrenamiento de fuerza</h3><p style="color:var(--text-2);font-size:17px;line-height:1.6;margin:0">Desarrolla fuerza mediante una programación progresiva diseñada para mejorar la técnica, aumentar tu capacidad física y construir una base sólida para tu rendimiento.</p></div>
-  </div>
-  <div class="enfoque">
-    <img class="enfoque-img" src="assets/enfoque-hibrido.png" alt="Entrenamiento híbrido con cuerda y kettlebells en el studio">
-    <div><h3 class="display" style="font-size:22px;font-weight:400;color:var(--g);margin:0 0 12px">⚡ Entrenamiento híbrido</h3><p style="color:var(--text-2);font-size:17px;line-height:1.6;margin:0">Una combinación de fuerza, potencia y acondicionamiento físico diseñada para mejorar tu rendimiento de forma integral.</p></div>
-  </div>
-  <div class="enfoque">
-    <img class="enfoque-img" src="assets/enfoque-muscular-5.png" alt="Dos personas empujando trineos de entrenamiento en el studio">
-    <div><h3 class="display" style="font-size:22px;font-weight:400;color:var(--g);margin:0 0 12px">💪 Desarrollo muscular</h3><p style="color:var(--text-2);font-size:17px;line-height:1.6;margin:0">Entrenamientos enfocados en aumentar la masa muscular mediante una planificación estructurada, adaptable a diferentes niveles de experiencia y objetivos.</p></div>
-  </div>
+  <h2 class="display" id="enfoque-titulo"></h2>
+  <div id="enfoque-filas"></div>
 </section>
 
 <section id="planes">
@@ -270,6 +255,56 @@
     nav.classList.remove('open');
     document.querySelector('.menu-btn').setAttribute('aria-expanded', 'false');
   });
+</script>
+<script>
+  // The services and the training approach come from the Sitio web data the app publishes (data/site.json).
+  (function () {
+    function el(tag, attrs, text) {
+      var n = document.createElement(tag);
+      Object.keys(attrs || {}).forEach(function (k) { n.setAttribute(k, attrs[k]); });
+      if (text != null) n.textContent = text;
+      return n;
+    }
+    function slug(s) {
+      return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    }
+    fetch('data/site.json', { cache: 'no-store' })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        var sections = d.sections || [];
+        var services = sections.find(function (x) { return x.kind === 'serviceCards'; });
+        var approach = sections.find(function (x) { return x.kind === 'featureRows'; });
+        if (services && services.collection) {
+          document.getElementById('servicios-titulo').textContent = services.title;
+          var grid = document.getElementById('servicios-grid');
+          services.collection.entries.forEach(function (e) {
+            var card = el('a', {
+              href: 'servicios/' + slug(e.title) + '/',
+              class: 'cell',
+              style: 'display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;padding:28px;text-decoration:none;color:var(--w);border:2px solid var(--line);background-size:cover;background-position:center;background-image:linear-gradient(var(--overlay),var(--overlay-strong)),url(\'' + e.image + '\');'
+            });
+            card.appendChild(el('h3', { class: 'display', style: 'color:var(--g);font-size:22px;font-weight:400;margin:0 0 10px' }, e.title));
+            card.appendChild(el('p', { style: 'margin:0;color:var(--text-2);font-size:15px;line-height:1.5' }, e.text || ''));
+            card.appendChild(el('span', { style: "margin-top:16px;color:var(--g);font-family:'Bungee',sans-serif;font-size:13px" }, 'Ver detalles \u2192'));
+            grid.appendChild(card);
+          });
+        }
+        if (approach && approach.collection) {
+          document.getElementById('enfoque-titulo').textContent = approach.title;
+          var rows = document.getElementById('enfoque-filas');
+          approach.collection.entries.forEach(function (e) {
+            var row = el('div', { class: 'enfoque' });
+            row.appendChild(el('img', { class: 'enfoque-img', src: e.image, alt: e.title }));
+            var body = el('div');
+            body.appendChild(el('h3', { class: 'display', style: 'font-size:22px;font-weight:400;color:var(--g);margin:0 0 12px' }, e.title));
+            body.appendChild(el('p', { style: 'color:var(--text-2);font-size:17px;line-height:1.6;margin:0' }, e.text || ''));
+            row.appendChild(body);
+            rows.appendChild(row);
+          });
+        }
+      })
+      .catch(function () {});
+  })();
 </script>
 </body>
 </html>
