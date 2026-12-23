@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-23T18:42:57.453Z",
+  "publishedAt": "2026-12-23T19:11:22.989Z",
   "sections": [
     {
       "id": "01a2a008-dd06-7014-8546-282fc7aa7cfe",
@@ -388,24 +388,6 @@
             "title": "Desarrollo muscular",
             "text": "Entrenamientos enfocados en aumentar la masa muscular mediante una planificación estructurada, adaptable a diferentes niveles de experiencia y objetivos.",
             "image": "assets/media/01a2a014-df23-706f-8bc7-250c52eb1f58.png"
-          }
-        ]
-      }
-    },
-    {
-      "id": "01a2a01b-5483-7059-9e6c-55d731be7b7a",
-      "kind": "featureRows",
-      "title": "Coach",
-      "format": "rows",
-      "collection": {
-        "id": "01a2a01a-7be3-702e-ac66-fef507b414bf",
-        "name": "Coaches",
-        "entries": [
-          {
-            "id": "01a2a01a-e5d0-707e-96b2-0066b046967b",
-            "title": "Isael Murillo",
-            "text": "Dueño de Hevrom Fitness Studio. Entrena con fuerza, formato híbrido y acondicionamiento físico, siempre con acompañamiento profesional.",
-            "image": "assets/media/01a2a01a-2f49-7074-b8dc-2ee9ee3b1640.jpg"
           }
         ]
       }
