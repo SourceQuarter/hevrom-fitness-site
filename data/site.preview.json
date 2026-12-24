@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-24T10:03:33.773Z",
+  "publishedAt": "2026-12-24T10:17:13.802Z",
   "sections": [
     {
       "id": "01a2a011-2c1e-7035-a9fa-cb3ee3c3d00d",
@@ -53,13 +53,13 @@
         "entries": [
           {
             "id": "01a2a015-a243-705a-b59c-9ffb2e20f01e",
-            "title": "Entrenamiento de fuerza",
+            "title": "💪 Entrenamiento de fuerza",
             "text": "Desarrolla fuerza mediante una programación progresiva diseñada para mejorar la técnica, aumentar tu capacidad física y construir una base sólida para tu rendimiento.",
             "image": "assets/media/01a2a013-c156-7075-aeec-b3662cb97e56.png"
           },
           {
             "id": "01a2a016-0645-701d-a97f-1234d1e87133",
-            "title": "Entrenamiento híbrido",
+            "title": "🔥 Entrenamiento híbrido",
             "text": "Una combinación de fuerza, potencia y acondicionamiento físico diseñada para mejorar tu rendimiento de forma integral.",
             "image": "assets/media/01a2a014-5073-7014-a418-384cb4e38640.png"
           },
